@@ -1,0 +1,472 @@
+{
+  "battery": [
+    {
+      "name": "g0_n31_p0.15",
+      "n": 31,
+      "m": 70,
+      "truth": 14
+    },
+    {
+      "name": "g1_n19_p0.25",
+      "n": 19,
+      "m": 46,
+      "truth": 7
+    },
+    {
+      "name": "g2_n34_p0.55",
+      "n": 34,
+      "m": 305,
+      "truth": 7
+    },
+    {
+      "name": "g3_n33_p0.4",
+      "n": 33,
+      "m": 205,
+      "truth": 8
+    },
+    {
+      "name": "g4_n31_p0.15",
+      "n": 31,
+      "m": 66,
+      "truth": 14
+    },
+    {
+      "name": "g5_n33_p0.55",
+      "n": 33,
+      "m": 277,
+      "truth": 6
+    },
+    {
+      "name": "g6_n29_p0.15",
+      "n": 29,
+      "m": 59,
+      "truth": 13
+    },
+    {
+      "name": "g7_n19_p0.25",
+      "n": 19,
+      "m": 56,
+      "truth": 7
+    },
+    {
+      "name": "g8_n34_p0.55",
+      "n": 34,
+      "m": 306,
+      "truth": 6
+    },
+    {
+      "name": "g9_n23_p0.15",
+      "n": 23,
+      "m": 46,
+      "truth": 10
+    },
+    {
+      "name": "g10_n25_p0.15",
+      "n": 25,
+      "m": 37,
+      "truth": 14
+    },
+    {
+      "name": "g11_n29_p0.4",
+      "n": 29,
+      "m": 178,
+      "truth": 7
+    }
+  ],
+  "baseline": {
+    "label": "baseline",
+    "closed": 0,
+    "mean_gap": 3.1666666666666665,
+    "max_gap": 5.0,
+    "rows": [
+      {
+        "inst": "g0_n31_p0.15",
+        "truth": 14,
+        "lower": 14,
+        "upper": "17",
+        "status": "BOUNDED",
+        "gap": 3.0,
+        "primal_size": 14
+      },
+      {
+        "inst": "g1_n19_p0.25",
+        "truth": 7,
+        "lower": 6,
+        "upper": "9",
+        "status": "BOUNDED",
+        "gap": 3.0,
+        "primal_size": 6
+      },
+      {
+        "inst": "g2_n34_p0.55",
+        "truth": 7,
+        "lower": 5,
+        "upper": "9",
+        "status": "BOUNDED",
+        "gap": 4.0,
+        "primal_size": 5
+      },
+      {
+        "inst": "g3_n33_p0.4",
+        "truth": 8,
+        "lower": 8,
+        "upper": "11",
+        "status": "BOUNDED",
+        "gap": 3.0,
+        "primal_size": 8
+      },
+      {
+        "inst": "g4_n31_p0.15",
+        "truth": 14,
+        "lower": 12,
+        "upper": "16",
+        "status": "BOUNDED",
+        "gap": 4.0,
+        "primal_size": 12
+      },
+      {
+        "inst": "g5_n33_p0.55",
+        "truth": 6,
+        "lower": 5,
+        "upper": "10",
+        "status": "BOUNDED",
+        "gap": 5.0,
+        "primal_size": 5
+      },
+      {
+        "inst": "g6_n29_p0.15",
+        "truth": 13,
+        "lower": 13,
+        "upper": "16",
+        "status": "BOUNDED",
+        "gap": 3.0,
+        "primal_size": 13
+      },
+      {
+        "inst": "g7_n19_p0.25",
+        "truth": 7,
+        "lower": 6,
+        "upper": "8",
+        "status": "BOUNDED",
+        "gap": 2.0,
+        "primal_size": 6
+      },
+      {
+        "inst": "g8_n34_p0.55",
+        "truth": 6,
+        "lower": 6,
+        "upper": "8",
+        "status": "BOUNDED",
+        "gap": 2.0,
+        "primal_size": 6
+      },
+      {
+        "inst": "g9_n23_p0.15",
+        "truth": 10,
+        "lower": 10,
+        "upper": "13",
+        "status": "BOUNDED",
+        "gap": 3.0,
+        "primal_size": 10
+      },
+      {
+        "inst": "g10_n25_p0.15",
+        "truth": 14,
+        "lower": 14,
+        "upper": "16",
+        "status": "BOUNDED",
+        "gap": 2.0,
+        "primal_size": 14
+      },
+      {
+        "inst": "g11_n29_p0.4",
+        "truth": 7,
+        "lower": 6,
+        "upper": "10",
+        "status": "BOUNDED",
+        "gap": 4.0,
+        "primal_size": 6
+      }
+    ]
+  },
+  "champion": {
+    "label": "campeao",
+    "closed": 2,
+    "mean_gap": 2.1666666666666665,
+    "max_gap": 4.0,
+    "rows": [
+      {
+        "inst": "g0_n31_p0.15",
+        "truth": 14,
+        "lower": 14,
+        "upper": "14",
+        "status": "CERTIFIED",
+        "gap": 0.0,
+        "primal_size": 14
+      },
+      {
+        "inst": "g1_n19_p0.25",
+        "truth": 7,
+        "lower": 6,
+        "upper": "8",
+        "status": "BOUNDED",
+        "gap": 2.0,
+        "primal_size": 6
+      },
+      {
+        "inst": "g2_n34_p0.55",
+        "truth": 7,
+        "lower": 5,
+        "upper": "9",
+        "status": "BOUNDED",
+        "gap": 4.0,
+        "primal_size": 5
+      },
+      {
+        "inst": "g3_n33_p0.4",
+        "truth": 8,
+        "lower": 8,
+        "upper": "10",
+        "status": "BOUNDED",
+        "gap": 2.0,
+        "primal_size": 8
+      },
+      {
+        "inst": "g4_n31_p0.15",
+        "truth": 14,
+        "lower": 12,
+        "upper": "16",
+        "status": "BOUNDED",
+        "gap": 4.0,
+        "primal_size": 12
+      },
+      {
+        "inst": "g5_n33_p0.55",
+        "truth": 6,
+        "lower": 5,
+        "upper": "9",
+        "status": "BOUNDED",
+        "gap": 4.0,
+        "primal_size": 5
+      },
+      {
+        "inst": "g6_n29_p0.15",
+        "truth": 13,
+        "lower": 13,
+        "upper": "15",
+        "status": "BOUNDED",
+        "gap": 2.0,
+        "primal_size": 13
+      },
+      {
+        "inst": "g7_n19_p0.25",
+        "truth": 7,
+        "lower": 6,
+        "upper": "7",
+        "status": "BOUNDED",
+        "gap": 1.0,
+        "primal_size": 6
+      },
+      {
+        "inst": "g8_n34_p0.55",
+        "truth": 6,
+        "lower": 6,
+        "upper": "8",
+        "status": "BOUNDED",
+        "gap": 2.0,
+        "primal_size": 6
+      },
+      {
+        "inst": "g9_n23_p0.15",
+        "truth": 10,
+        "lower": 10,
+        "upper": "12",
+        "status": "BOUNDED",
+        "gap": 2.0,
+        "primal_size": 10
+      },
+      {
+        "inst": "g10_n25_p0.15",
+        "truth": 14,
+        "lower": 14,
+        "upper": "14",
+        "status": "CERTIFIED",
+        "gap": 0.0,
+        "primal_size": 14
+      },
+      {
+        "inst": "g11_n29_p0.4",
+        "truth": 7,
+        "lower": 6,
+        "upper": "9",
+        "status": "BOUNDED",
+        "gap": 3.0,
+        "primal_size": 6
+      }
+    ]
+  },
+  "champion_w": [
+    -0.26041706066865444,
+    -0.43972148078596085,
+    0.4825554055858157,
+    1.4458714781965005,
+    0.5978449481105826
+  ],
+  "history": [
+    {
+      "gen": 1,
+      "global_best": -80.0,
+      "per_island": [
+        -87.0,
+        -84.0,
+        -87.0,
+        -80.0
+      ],
+      "closed": 2
+    },
+    {
+      "gen": 2,
+      "global_best": -78.0,
+      "per_island": [
+        -84.0,
+        -84.0,
+        -79.0,
+        -78.0
+      ],
+      "closed": 2
+    },
+    {
+      "gen": 3,
+      "global_best": -78.0,
+      "per_island": [
+        -84.0,
+        -84.0,
+        -79.0,
+        -78.0
+      ],
+      "closed": 2
+    },
+    {
+      "gen": 4,
+      "global_best": -77.0,
+      "per_island": [
+        -77.0,
+        -77.0,
+        -77.0,
+        -77.0
+      ],
+      "closed": 2
+    },
+    {
+      "gen": 5,
+      "global_best": -77.0,
+      "per_island": [
+        -77.0,
+        -77.0,
+        -77.0,
+        -77.0
+      ],
+      "closed": 2
+    },
+    {
+      "gen": 6,
+      "global_best": -76.0,
+      "per_island": [
+        -77.0,
+        -77.0,
+        -77.0,
+        -76.0
+      ],
+      "closed": 2
+    },
+    {
+      "gen": 7,
+      "global_best": -76.0,
+      "per_island": [
+        -77.0,
+        -77.0,
+        -77.0,
+        -76.0
+      ],
+      "closed": 2
+    },
+    {
+      "gen": 8,
+      "global_best": -76.0,
+      "per_island": [
+        -76.0,
+        -76.0,
+        -76.0,
+        -76.0
+      ],
+      "closed": 2
+    },
+    {
+      "gen": 9,
+      "global_best": -76.0,
+      "per_island": [
+        -76.0,
+        -76.0,
+        -76.0,
+        -76.0
+      ],
+      "closed": 2
+    },
+    {
+      "gen": 10,
+      "global_best": -76.0,
+      "per_island": [
+        -76.0,
+        -76.0,
+        -76.0,
+        -76.0
+      ],
+      "closed": 2
+    },
+    {
+      "gen": 11,
+      "global_best": -76.0,
+      "per_island": [
+        -76.0,
+        -76.0,
+        -76.0,
+        -76.0
+      ],
+      "closed": 2
+    },
+    {
+      "gen": 12,
+      "global_best": -76.0,
+      "per_island": [
+        -76.0,
+        -76.0,
+        -76.0,
+        -76.0
+      ],
+      "closed": 2
+    },
+    {
+      "gen": 13,
+      "global_best": -76.0,
+      "per_island": [
+        -76.0,
+        -76.0,
+        -76.0,
+        -76.0
+      ],
+      "closed": 2
+    },
+    {
+      "gen": 14,
+      "global_best": -76.0,
+      "per_island": [
+        -76.0,
+        -76.0,
+        -76.0,
+        -76.0
+      ],
+      "closed": 2
+    }
+  ],
+  "seconds": 24.4
+}
