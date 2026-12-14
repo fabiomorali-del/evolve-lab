@@ -92,6 +92,26 @@ implementação correta do QR [17,8,6] pelo método do idempotente.
 Ver também [`docs/02`](docs/02-como-auditar-um-verificador.md) — as cinco
 perguntas para não ser enganado por um "PASSOU".
 
+## Exp04/05: tabu search e o bug da semente
+
+O tabu (bitsets, O(N) por palavra) sobe A2(17,6) de 139 para 155. Com a semente
+QR **correta** ([18,9,6], 512 palavras) ele não acha 513 em 45 s × 3 sementes:
+
+| alvo | achado | publicado |
+|---|---|---|
+| A2(17,6) do zero | 155 | ≥ 260 |
+| A2(17,6) semente QR | 256 | ≥ 260 |
+| A2(18,6) semente [18,9,6] | 512 (empatou) | ≥ 512, ≤ 673 |
+
+**Bug corrigido e documentado**: o QR de comprimento 17 tem dimensão **9**, não
+8. O idempotente `e_Q` inclui `(x-1)` indevidamente (|Q|=8 é par), e eu
+trabalhava com um subcódigo de 256 palavras. Corrigido por busca de coset, sem
+fatorar polinômios: `[17,9,5]` e estendido `[18,9,6]`, ambos verificados.
+
+Ver [`docs/04`](docs/04-tabu-e-o-bug-da-semente.md) — R18: antes de concluir
+que o buscador não melhora, verifique que o ponto de partida é o que você
+pensa que é.
+
 ## Próximo
 
 O certificado precisa de um objeto mais forte que cliques: SDP/Lovász com

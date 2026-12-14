@@ -1,0 +1,9 @@
+{
+  "subcode_size": 256,
+  "subcode_dmin": 6,
+  "qr17_size": 512,
+  "qr17_dmin": 5,
+  "qr18_size": 512,
+  "qr18_dmin": 6,
+  "matches_published_512": true
+}
