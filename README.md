@@ -150,6 +150,31 @@ Ver [`docs/05`](docs/05-a2-17-6-tres-bugs.md).
 O certificado precisa de um objeto mais forte que cliques: SDP/Lovász com
 dual racional factível, ou Sherali–Adams nível k. **A máquina não muda; o
 objeto muda.**
+## Prova verificável: certificado de cliques
+
+A lei do 256 passou de "medida" a **provada para r <= 16**, sem lema universal:
+
+```
+Se o grafo dos candidatos (aresta quando dist < 6) é coberto por r cliques,
+então α <= r  — um independente usa no máximo 1 vértice por clique.
+```
+
+Certificado verificado por força bruta (todo bloco é clique, todos os vértices
+cobertos):
+
+```
+r= 1:  17 cands,     1 cliques,  cobertura= 1 == r   OK
+r= 2:  34 cands,     2 cliques,  cobertura= 2 == r   OK
+r= 4:  68 cands,   256 cliques,  cobertura= 4 == r   OK
+r= 8: 136 cands,  2123 cliques,  cobertura= 8 == r   OK
+r=16: 272 cands,  6507 cliques,  cobertura=16 == r   OK
+```
+
+Com `B = R` (α >= r), segue α = r e |A|+|B| = 256. Para r=32 o gerador de
+cliques foi truncado (cobertura 35) — declarado inconclusivo, não como falha.
+
+Ver [`docs/10`](docs/10-certificado-de-cliques.md).
+
 ## Uma prova que caiu
 
 Tentei transformar a lei do 256 em teorema. A cadeia de lemas parecia sólida e

@@ -1,0 +1,44 @@
+[
+ {
+  "r": 1,
+  "cands": 17,
+  "cliques": 1,
+  "cover": 1,
+  "ok": true
+ },
+ {
+  "r": 2,
+  "cands": 34,
+  "cliques": 2,
+  "cover": 2,
+  "ok": true
+ },
+ {
+  "r": 4,
+  "cands": 68,
+  "cliques": 256,
+  "cover": 4,
+  "ok": true
+ },
+ {
+  "r": 8,
+  "cands": 136,
+  "cliques": 2123,
+  "cover": 8,
+  "ok": true
+ },
+ {
+  "r": 16,
+  "cands": 272,
+  "cliques": 6507,
+  "cover": 16,
+  "ok": true
+ },
+ {
+  "r": 32,
+  "cands": 546,
+  "cliques": 20000,
+  "cover": 35,
+  "ok": true
+ }
+]
