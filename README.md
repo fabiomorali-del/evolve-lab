@@ -23,15 +23,23 @@ Então a arquitetura correta separa três coisas que costumam ser misturadas:
 float. Rejeita 6 classes de certificado mentiroso. BnB de α validado contra
 força bruta em 120 grafos aleatórios, 0 discordâncias.
 
-**Exp01 rodado e medido** — e o resultado reorientou o projeto:
+**Exp01 rodado, medido — e o resultado NÃO sustenta "evolução funciona".**
+Decompondo o ganho pelo fitness registrado por geração:
 
 ```
-             fechados  gap_medio  gap_max
-baseline       0/12      3.167     5.000
-campeao        2/12      2.167     4.000
+baseline (pick a mao)      gap 3.167   fechados 0
+gen 1  (pesos ALEATORIOS)  gap 2.500   fechados 2
+gen 14 (campeao)           gap 2.167   fechados 2
+
+ganho de ter picker parametrizado : +0.667  (67%)
+ganho de evoluir de fato          : +0.333  (33%)
 ```
 
-Ganho real, mas modesto. E o teto do certificado foi medido:
+Os casos "fechados" já apareciam com pesos aleatórios. A evolução não abriu
+nenhum caso novo e fica em platô (−76.000) da geração 6 à 14. O loop funciona
+mecanicamente; nesta bateria não superou o acaso parametrizado.
+
+E o teto do certificado foi medido — este é o achado que importa:
 
 ```
 n=31 p=0.15    alpha=15   teto LP(cliques)=19

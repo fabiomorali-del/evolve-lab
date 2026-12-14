@@ -65,14 +65,31 @@ contagem desemparelhada    -> INVALID  2 cliques para 1 pesos
              fechados  gap_medio  gap_max
 baseline       0/12      3.167     5.000
 campeao        2/12      2.167     4.000
-
-delta fechados: +2
-ganho gap medio: +1.000
 ```
 
-A evolução melhorou. E então o dado que derruba a leitura ingênua: as **quatro
-ilhas convergiram para o mesmo fitness na geração 4** (`[-77,-77,-77,-77]`) e
-ficaram lá até a 14. A máquina parou de explorar.
+À primeira vista, "+2 fechados, gap −1,000". **Isso é generoso demais.** O
+fitness está registrado por geração, então decomponho o ganho:
+
+```
+baseline (pick escrito a mao)   gap medio 3.167
+gen 1 (pesos ALEATORIOS)        gap medio 2.500   fechados 2
+gen 14 (campeao evoluido)       gap medio 2.167   fechados 2
+
+ganho de existir um picker por features : +0.667  (67%)
+ganho de evoluir de fato                : +0.333  (33%)
+```
+
+Os **2 fechados já existiam com pesos aleatórios na geração 1**. A evolução
+não abriu nenhum caso novo; só apertou o gap médio em 10%. Dois terços do
+"ganho" são trocar uma heurística à mão por uma parametrizada — o que não é
+descoberta, é refatoração com passos extras.
+
+E a partir da geração 6 o fitness fica travado em −76,000 até a 14: **nada
+aconteceu nas últimas 8 gerações.** As quatro ilhas convergiram para o mesmo
+ponto (`[-77,-77,-77,-77]` na geração 4).
+
+Veredito honesto: o loop funciona mecanicamente, mas nesta bateria ele não
+encontrou nada que a versão parametrizada não achasse por acaso.
 
 ## O achado que muda o alvo
 
@@ -99,8 +116,10 @@ gap, porque o objeto dual é fraco demais nesta classe de grafos.
 1. **A arquitetura está de pé e é honesta.** Verificador exato validado contra
    força bruta; certificados falsos rejeitados; fitness lê o certificado
    verificado, nunca uma estimativa interna.
-2. **Ganho medido, mas modesto:** 0 → 2 fechados, gap 3,167 → 2,167. Não é
-   "ver além"; é o esperado de uma busca local bem feita.
+2. **Ganho medido, mas quase todo trivial:** dos +1,000 de gap, +0,667 vêm
+   de existir um picker parametrizado (pesos aleatórios já o obtêm) e +0,333
+   da evolução. Zero casos novos abertos. Não é "ver além" — é busca local
+   com platô na geração 6.
 3. **O limite é o certificado, não o buscador.** Medido, não suposto: o teto LP
    está 2–7 unidades acima de α nos casos testados.
 4. **Convergência prematura é real e mensurável:** 4 ilhas com fitness idêntico
