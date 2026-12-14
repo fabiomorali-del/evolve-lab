@@ -1,0 +1,26 @@
+[
+  {
+    "label": "QR [17,8,6]",
+    "base": 256,
+    "candidates": 0,
+    "extra": 0,
+    "total": 256,
+    "status": "VALID",
+    "dmin": 6,
+    "verdict": "abaixo (256 < 260)",
+    "seconds": 0.1,
+    "extra_words": []
+  },
+  {
+    "label": "lexicode [17,8,6]",
+    "base": 256,
+    "candidates": 0,
+    "extra": 0,
+    "total": 256,
+    "status": "VALID",
+    "dmin": 6,
+    "verdict": "abaixo (256 < 260)",
+    "seconds": 0.1,
+    "extra_words": []
+  }
+]

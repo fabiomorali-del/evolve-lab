@@ -93,6 +93,36 @@ def exact_independent(cand: np.ndarray, d: int, budget: float = 60.0) -> list[in
     return [int(cand[i]) for i in best]
 
 
+def distance_to_code(C: np.ndarray, n: int, block: int = 128) -> np.ndarray:
+    """dmin(w) = min_{c in C} bitcount(w ^ c), para todo w em 2^n."""
+    allw = np.arange(1 << n, dtype=np.uint64)
+    dmin = np.full(1 << n, n, dtype=np.int16)
+    for i in range(0, C.shape[0], block):
+        for c in C[i:i + block]:
+            np.minimum(dmin, np.bitwise_count(allw ^ c), out=dmin)
+    return dmin
+
+
+def candidates(C: np.ndarray, n: int, d: int) -> np.ndarray:
+    """Palavras a distancia >= d do codigo inteiro (condicao CORRETA)."""
+    allw = np.arange(1 << n, dtype=np.uint64)
+    return allw[distance_to_code(C, n) >= d]
+
+
+def analyse(C: np.ndarray, n: int, d: int, budget: float = 120.0) -> dict:
+    """Conta candidatos e procura o maior conjunto mutuamente compativel."""
+    t0 = time.time()
+    cand = candidates(C, n, d)
+    dt = time.time() - t0
+    print(f"    candidatos (dist ao codigo >= {d}): {len(cand)} em {dt:.1f}s")
+    if len(cand) == 0:
+        return {"candidates": 0, "extra": [], "seconds": round(dt, 1)}
+    extra = exact_independent(cand, d, budget=budget)
+    print(f"    maior conjunto mutuamente compativel: {len(extra)}")
+    return {"candidates": len(cand), "extra": extra,
+            "seconds": round(time.time() - t0, 1)}
+
+
 def extend_code(base: list[int], n: int, d: int, budget: float = 90.0):
     from .codes import verify_code
     C = np.array(sorted(set(base)), dtype=np.uint64)

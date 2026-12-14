@@ -143,7 +143,7 @@ não consultava `vv.status`. Um pipeline pode verificar corretamente e ainda
 assim mentir na apresentação. Se eu tivesse lido só a segunda linha, teria
 anunciado um recorde de 504 num problema cujo upper bound é 340.
 
-Ver [`docs/05`](docs/05-a2-17-6-dois-bugs.md).
+Ver [`docs/05`](docs/05-a2-17-6-tres-bugs.md).
 
 ## Próximo
 

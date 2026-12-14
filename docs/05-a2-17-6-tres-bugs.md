@@ -1,4 +1,4 @@
-# 05 — A2(17,6): dois bugs, uma conclusão limpa
+# 05 — A2(17,6): três bugs, uma conclusão limpa
 
 **Data:** 2026-12-14 · Medido neste host.
 
@@ -46,7 +46,9 @@ das duas bases sem violar a distância mínima.
 
 ---
 
-## Os dois bugs, e por que o segundo importa mais
+## Os bugs, e por que o segundo importa mais
+
+Três no total, e cada um ensina uma coisa diferente.
 
 ### Bug 1 — o MIS devolvia conjunto inválido
 
@@ -96,17 +98,32 @@ a verificação*.
 
 ```
 Duas bases lineares [17,8,6] independentes (QR e lexicode):
-  admissiveis = 0 em ambas
+  distancia ao codigo, candidatos = 0 em ambas     (0.1s, vetorizado)
 ```
 
-Interpretação: em `n=17, d=6`, **códigos lineares de dimensão 8 são maximais**.
-Não existe extensão linear — e isso é coerente com a tabela, porque dimensão 9
+Interpretação: em `n=17, d=6`, **estas duas bases lineares de dimensão 8 são
+maximais**. Não existe extensão. É coerente com a tabela, porque dimensão 9
 daria 512 palavras, muito acima do upper bound 340.
 
 Consequência: o recorde de 260 **não é** um código linear de 256 mais 4
 palavras. Precisa ser um código genuinamente não-linear, cuja estrutura não
-contém nenhum [17,8,6] maximal como subcódigo. Isso é uma classe de objeto que
-minhas construções não cobrem.
+contém nenhum `[17,8,6]` maximal como subcódigo. Isso é uma classe de objeto
+que minhas construções não cobrem.
+
+### O terceiro bug: condição de filtro errada
+
+O `coset.py` considerava `w` admissível se `peso(w) >= d`. Mas a condição é
+`dist(w, c) >= d` para **todo** `c` no código. Medido, contraexemplo exato:
+
+```
+candidato 1502: peso 8  (passa o filtro errado)
+                min dist a base = 2  (base[2]=1501, distancia 2)
+```
+
+O filtro errado produzia 248 "compatíveis" onde o correto dá 0. A versão
+correta (`distance_to_code`, uma passada vetorizada sobre 2^17) responde em
+**0,1 s** contra os **125 s** do método errado — mais rápida *e* correta,
+porque evita BnB sobre 131 mil cosetos.
 
 ---
 

@@ -1,4 +1,7 @@
 {
+ "verdict": "DESCARTADO: verificador rejeitou (distancia minima 2 < 6 exigido)",
+ "accepted": false,
+ "reason": "distancia minima 2 < 6 exigido",
  "base": 256,
  "extra": 248,
  "total": 504,

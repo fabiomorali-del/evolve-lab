@@ -65,6 +65,9 @@ def main() -> int:
     out = Path(__file__).resolve().parent / "results" / "exp07.json"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps({
+        "verdict": tag,
+        "accepted": vv.status == "VALID",
+        "reason": vv.reason,
         "base": len(base), "extra": len(extra), "total": len(full),
         "coset": res["coset"], "status": vv.status,
         "dmin": vv.min_distance, "published": lo,

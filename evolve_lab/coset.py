@@ -122,10 +122,16 @@ def search_cosets(words: np.ndarray, n: int, d: int,
         if time.time() - t0 > 400:
             break
         coset = np.array(sorted({(int(x) ^ rep) for x in C}), dtype=np.uint64)
-        # filtra: distancia >= d de todo C  <=>  peso do coseto >= d
-        # (dist(w, c) = peso(w^c), w^c percorre o coseto inteiro)
+        # CONDICAO CORRETA: w serve se dist(w,c) >= d para TODO c em C.
+        # Como {w ^ c : c em C} = coseto inteiro, isso equivale a dizer que
+        # TODO elemento do coseto tem peso >= d.
+        # A versao anterior filtrava por pesos[correspondente a w] >= d, o que
+        # aceitava palavras a distancia 2 da base (medido: 1502 dista 2 de 1501).
         weights = np.bitwise_count(coset)
-        cand = coset[weights >= d]
+        if int(weights.min()) < d:
+            tested += 1
+            continue
+        cand = coset
         if cand.shape[0] < max(4, len(best)):
             tested += 1
             continue
