@@ -1,0 +1,138 @@
+{
+ "violacoes": 0,
+ "rows": [
+  {
+   "r": 5,
+   "|A|": 251,
+   "|B|max": 5,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 6,
+   "|A|": 250,
+   "|B|max": 6,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 7,
+   "|A|": 249,
+   "|B|max": 7,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 8,
+   "|A|": 248,
+   "|B|max": 8,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 9,
+   "|A|": 247,
+   "|B|max": 9,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 10,
+   "|A|": 246,
+   "|B|max": 10,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 11,
+   "|A|": 245,
+   "|B|max": 11,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 12,
+   "|A|": 244,
+   "|B|max": 12,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 13,
+   "|A|": 243,
+   "|B|max": 13,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 14,
+   "|A|": 242,
+   "|B|max": 14,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 15,
+   "|A|": 241,
+   "|B|max": 15,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 16,
+   "|A|": 240,
+   "|B|max": 16,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 17,
+   "|A|": 239,
+   "|B|max": 17,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 18,
+   "|A|": 238,
+   "|B|max": 18,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 19,
+   "|A|": 237,
+   "|B|max": 19,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 20,
+   "|A|": 236,
+   "|B|max": 20,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 21,
+   "|A|": 235,
+   "|B|max": 21,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 22,
+   "|A|": 234,
+   "|B|max": 22,
+   "total_max": 256,
+   "delta_max": 0
+  },
+  {
+   "r": 23,
+   "|A|": 233,
+   "|B|max": 23,
+   "total_max": 256,
+   "delta_max": 0
+  }
+ ]
+}

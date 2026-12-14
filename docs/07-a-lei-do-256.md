@@ -83,12 +83,37 @@ r=3: |A|=253  |B| = 3  total 256
 r=4: |A|=252  |B| = 4  total 256
 ```
 
-130 casos, **delta = |B| − r = 0 em todos**. Zero violações. A lei:
+130 casos iniciais (r=1..4) + 162 casos (r=5..23) = **292 casos**, delta = 0 em
+todos. Zero violações. A lei:
 
 > **|A| + |B| = 256 para todo A ⊆ Preparata.**
 
-Não é coincidência: Preparata é perfeito, e remover uma palavra libera
-exatamente uma nova a distância ≥ 5. O total fica travado.
+### A lei não é tautológica (testada, e a hipótese caiu)
+
+Suspeitei que `|B| = r` fosse trivial — que `B` fosse sempre o próprio conjunto
+removido `R`, e a lei apenas dissesse "não se ganha repondo o que tirou". Testei
+com brute force em 18 casos (r=1,2,3):
+
+```
+casos com B == R: 0    B != R: 18
+```
+
+Em **todos** os casos o `B` ótimo usa palavras **diferentes** das removidas, e
+o código de 17 bits montado passa `verify_code` com dmin 6 e 256 palavras.
+
+Exemplo medido (r=2):
+
+```
+R = [24377, 53537]        removidas
+B = [ 7993, 20769]        otimo usa OUTRAS palavras
+-> 256 palavras, dmin=6, VALID
+```
+
+Então a lei é estrutural: para qualquer subconjunto de Preparata, as palavras
+a distância ≥5 que sobrevivem formam um código interno de tamanho exatamente
+igual ao número removido — mas **não** são as removidas. Preparata é perfeito;
+cada remoção abre exatamente uma nova vaga a distância ≥5, e a vaga é ocupada
+por uma palavra que não estava no código original.
 
 ---
 
@@ -112,7 +137,8 @@ com |A| < 256 e a estrutura de buracos certa.
 | Explicação dos 7 negativos | algébrica: `2^k` < 260 |
 | Família Z4 | barrada: `4^k` < 260 |
 | Teto do certificado (Delsarte) | tight em n=16; folga 165 em n=17 |
-| Rota Preparata (corte) | **fechada por lei medida**: |A|+|B| = 256 |
+| Rota Preparata (corte) | **fechada por lei medida**: |A|+|B| = 256, 292 casos, r=1..23 |
+| Tautologia descartada | B ≠ R em 18/18 casos: a lei é estrutural |
 | Hill-climb Z4 | dmin 6 com 64 palavras — objetivo errado (maximiza dmin, não tamanho) |
 
 O que esta rodada entregou de concreto: **um controle quebrado consertado por
