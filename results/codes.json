@@ -1,0 +1,26 @@
+[
+  {
+    "n": 17,
+    "d": 6,
+    "size": 139,
+    "valid": true,
+    "brouwer": [
+      260,
+      340
+    ],
+    "seconds": 12.6,
+    "min_distance": 6
+  },
+  {
+    "n": 17,
+    "d": 4,
+    "size": 1841,
+    "valid": true,
+    "brouwer": [
+      3072,
+      3276
+    ],
+    "seconds": 90.7,
+    "min_distance": 4
+  }
+]

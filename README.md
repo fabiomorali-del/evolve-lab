@@ -70,6 +70,28 @@ python3 -m venv .venv && .venv/bin/pip install numpy scipy
 .venv/bin/python exp01.py
 ```
 
+## Camada de códigos: o resultado honesto
+
+Testamos o alvo que o critério indicava — `A2(n,d)` — e o resultado foi
+negativo, medido:
+
+| Pergunta | Resposta |
+|---|---|
+| Verificação barata e exata? | sim (todos os pares) |
+| Minha busca alcança o ótimo? | **não**: [17,8,5] vs [17,8,6] provado |
+| A construção clássica (QR, 1970) ganha? | **sim**, e é ótima (Griesmer) |
+| Há buraco na tabela linear? | **não**: 105 pares (n,k), 0 buracos |
+
+Ou seja: na região varrida **não existe recorde possível**, e minha busca fica
+abaixo do estado da arte de 1970. Ver [`docs/03`](docs/03-tabela-de-codigos.md).
+
+O que fica: verificador de código validado contra Hamming [7,4,3] (16
+palavras), β-verificação dupla (dois algoritmos independentes concordam), e a
+implementação correta do QR [17,8,6] pelo método do idempotente.
+
+Ver também [`docs/02`](docs/02-como-auditar-um-verificador.md) — as cinco
+perguntas para não ser enganado por um "PASSOU".
+
 ## Próximo
 
 O certificado precisa de um objeto mais forte que cliques: SDP/Lovász com
