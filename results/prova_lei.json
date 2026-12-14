@@ -1,0 +1,13 @@
+{
+ "passo1_raio": 4,
+ "passo2_ok": true,
+ "n_c4_1": 4352,
+ "passo3_ok": true,
+ "diam_max": 2,
+ "tamanhos_C": {
+  "min": 17,
+  "max": 17
+ },
+ "formato_x_esfera1": 256,
+ "fechado": true
+}

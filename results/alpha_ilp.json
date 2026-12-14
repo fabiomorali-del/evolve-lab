@@ -1,0 +1,200 @@
+{
+ "violacoes": 0,
+ "rows": [
+  {
+   "r": 1,
+   "cands": 17,
+   "alpha": 1
+  },
+  {
+   "r": 1,
+   "cands": 17,
+   "alpha": 1
+  },
+  {
+   "r": 1,
+   "cands": 17,
+   "alpha": 1
+  },
+  {
+   "r": 2,
+   "cands": 34,
+   "alpha": 2
+  },
+  {
+   "r": 2,
+   "cands": 34,
+   "alpha": 2
+  },
+  {
+   "r": 2,
+   "cands": 34,
+   "alpha": 2
+  },
+  {
+   "r": 3,
+   "cands": 51,
+   "alpha": 3
+  },
+  {
+   "r": 3,
+   "cands": 51,
+   "alpha": 3
+  },
+  {
+   "r": 3,
+   "cands": 51,
+   "alpha": 3
+  },
+  {
+   "r": 4,
+   "cands": 68,
+   "alpha": 4
+  },
+  {
+   "r": 4,
+   "cands": 68,
+   "alpha": 4
+  },
+  {
+   "r": 4,
+   "cands": 68,
+   "alpha": 4
+  },
+  {
+   "r": 6,
+   "cands": 102,
+   "alpha": 6
+  },
+  {
+   "r": 6,
+   "cands": 102,
+   "alpha": 6
+  },
+  {
+   "r": 6,
+   "cands": 102,
+   "alpha": 6
+  },
+  {
+   "r": 8,
+   "cands": 136,
+   "alpha": 8
+  },
+  {
+   "r": 8,
+   "cands": 136,
+   "alpha": 8
+  },
+  {
+   "r": 8,
+   "cands": 136,
+   "alpha": 8
+  },
+  {
+   "r": 12,
+   "cands": 204,
+   "alpha": 12
+  },
+  {
+   "r": 12,
+   "cands": 204,
+   "alpha": 12
+  },
+  {
+   "r": 12,
+   "cands": 204,
+   "alpha": 12
+  },
+  {
+   "r": 16,
+   "cands": 272,
+   "alpha": 16
+  },
+  {
+   "r": 16,
+   "cands": 272,
+   "alpha": 16
+  },
+  {
+   "r": 16,
+   "cands": 272,
+   "alpha": 16
+  },
+  {
+   "r": 20,
+   "cands": 340,
+   "alpha": 20
+  },
+  {
+   "r": 20,
+   "cands": 340,
+   "alpha": 20
+  },
+  {
+   "r": 20,
+   "cands": 340,
+   "alpha": 20
+  },
+  {
+   "r": 24,
+   "cands": 408,
+   "alpha": 24
+  },
+  {
+   "r": 24,
+   "cands": 408,
+   "alpha": 24
+  },
+  {
+   "r": 24,
+   "cands": 408,
+   "alpha": 24
+  },
+  {
+   "r": 32,
+   "cands": 544,
+   "alpha": 32
+  },
+  {
+   "r": 32,
+   "cands": 545,
+   "alpha": 32
+  },
+  {
+   "r": 32,
+   "cands": 544,
+   "alpha": 32
+  },
+  {
+   "r": 48,
+   "cands": 823,
+   "alpha": 48
+  },
+  {
+   "r": 48,
+   "cands": 820,
+   "alpha": 48
+  },
+  {
+   "r": 48,
+   "cands": 820,
+   "alpha": 48
+  },
+  {
+   "r": 64,
+   "cands": 1110,
+   "alpha": 64
+  },
+  {
+   "r": 64,
+   "cands": 1123,
+   "alpha": 64
+  },
+  {
+   "r": 64,
+   "cands": 1119,
+   "alpha": 64
+  }
+ ]
+}

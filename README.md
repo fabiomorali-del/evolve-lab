@@ -150,6 +150,32 @@ Ver [`docs/05`](docs/05-a2-17-6-tres-bugs.md).
 O certificado precisa de um objeto mais forte que cliques: SDP/Lovász com
 dual racional factível, ou Sherali–Adams nível k. **A máquina não muda; o
 objeto muda.**
+## Uma prova que caiu
+
+Tentei transformar a lei do 256 em teorema. A cadeia de lemas parecia sólida e
+o `exp20` passou nos três primeiros. Mas eu tinha deixado **um lema sem teste**:
+
+```
+L4. se dist(u,v) >= 6 então N4(u) ∩ N4(v) = ∅
+```
+
+Enumeração total (`exp22`): **falso**, 1280 grupos de diâmetro 8. Meus 1054
+pares amostrados não viam a violação porque ela exige pares específicos —
+amostra de 2^32 não valida lema universal.
+
+O que sobrou é mais honesto e mais forte: **cobertura total** para os casos
+viáveis (`exp23`):
+
+```
+r=1:    256/256 subconjuntos      alpha = 1  ·  candidatos == união C(x)
+r=2:  32640/32640 subconjuntos    alpha = 2  ·  candidatos == união C(x)
+```
+
+`C(x) = {x} ∪ esfera-1(x)` tem 17 palavras e diâmetro 2, logo contribui no
+máximo 1 para B. É o argumento certo — por elemento, não por conjunto N4.
+
+Ver [`docs/09`](docs/09-uma-prova-que-caiu.md).
+
 ## O verdict: a camada que pode mentir mesmo com tudo certo
 
 Quatro vezes nesta sessão o cálculo estava certo e a conclusão estava errada,

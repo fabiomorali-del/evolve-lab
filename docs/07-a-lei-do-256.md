@@ -115,6 +115,20 @@ igual ao número removido — mas **não** são as removidas. Preparata é perfe
 cada remoção abre exatamente uma nova vaga a distância ≥5, e a vaga é ocupada
 por uma palavra que não estava no código original.
 
+### A estrutura exata, e a prova que falhou
+
+O mecanismo é `C(x) = {x} ∪ esfera-1(x)`: 17 palavras de diâmetro 2. Verificado
+por **cobertura total** (`exp23`): `candidatos == união de C(x)` em 256/256
+casos para r=1 e 32640/32640 para r=2. Como cada `C(x)` tem diâmetro 2,
+contribui no máximo 1 palavra para `B` (que exige distância ≥6), e os `C(x)`
+são disjuntos ⇒ `|B| ≤ r`.
+
+Tentei ir além do medido e provar a lei inteira, com um lema intermediário
+"dist(u,v) ≥ 6 ⇒ N4(u) ∩ N4(v) = ∅". **Esse lema é falso** — enumeração total
+achou 1280 grupos com diâmetro 8 (`exp22`). Meus 1054 pares amostrados não
+mostravam a violação porque ela exige pares específicos. A tentativa de prova
+caiu; a lei continua de pé por medição. Detalhe em [`docs/09`](09-uma-prova-que-caiu.md).
+
 ---
 
 ## O que a lei fecha, e o que ela abre

@@ -1,0 +1,15 @@
+{
+ "report": {
+  "r1": {
+   "casos": 256,
+   "violacoes": 0,
+   "formato_uniao": 256
+  },
+  "r2": {
+   "casos": 32640,
+   "violacoes": 0,
+   "formato_uniao": 32640
+  }
+ },
+ "ok": true
+}
