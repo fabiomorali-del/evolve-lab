@@ -150,6 +150,32 @@ Ver [`docs/05`](docs/05-a2-17-6-tres-bugs.md).
 O certificado precisa de um objeto mais forte que cliques: SDP/Lovász com
 dual racional factível, ou Sherali–Adams nível k. **A máquina não muda; o
 objeto muda.**
+## O verdict: a camada que pode mentir mesmo com tudo certo
+
+Quatro vezes nesta sessão o cálculo estava certo e a conclusão estava errada,
+sempre por uma métrica isolada decidindo:
+
+```
+exp07: "RECORDE! 504"          -> era INVALID dmin=2
+exp12: "CONTROLE FECHADO"      -> dmin 6 mas 64 palavras (alvo 256)
+exp15: "248 compatíveis"       -> filtro errado; correto era 0
+exp18: "sobrevive até r=24"    -> loop parou em r=9
+```
+
+O verificador estava certo nas quatro. Quem mentia era o código que decidia.
+`evolve_lab/verdict.py` fecha isso: um veredito é uma lista nomeada de
+condições, e só declara sucesso se **todas** passarem, ecoando cada valor medido.
+
+```
+[OK ] verificador VALID
+[OK ] dmin >= d exigido
+[FALHA] tamanho >= 260
+=> NAO FECHADO: falhou em tamanho >= 260
+```
+
+`test_verdict.py` reproduz a condição exata dos quatro bugs e exige recusa.
+Ver [`docs/08`](docs/08-o-verdict.md).
+
 ## A lei do 256: por que sete negativos eram um fato aritmético
 
 `A2(17,6) >= 260` com dmin 6. Todo código linear tem tamanho `2^k`:

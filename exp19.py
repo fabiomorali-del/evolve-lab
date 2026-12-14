@@ -32,6 +32,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from evolve_lab.codes import verify_code
+from evolve_lab.verdict import code_verdict
 
 ALLW = np.arange(1 << 16, dtype=np.uint64)
 P = np.array(json.loads(
@@ -87,8 +88,7 @@ def main() -> int:
             if not mesmo:
                 words = [int(w) << 1 for w in A] + [(w << 1) | 1 for w in B]
                 v = verify_code(sorted(set(words)), 17, 6)
-                print(f"       -> {v.size} palavras, dmin={v.min_distance}, {v.status}")
-
+                print(f"       -> {code_verdict(v, n=17, d=6, alvo=260).render()}")
     print(f"\ncasos com B == R: {iguais}   B != R: {diferentes}")
     out = Path(__file__).resolve().parent / "results" / "tautologia.json"
     out.write_text(json.dumps({"iguais": iguais, "diferentes": diferentes,
