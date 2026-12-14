@@ -112,6 +112,39 @@ Ver [`docs/04`](docs/04-tabu-e-o-bug-da-semente.md) — R18: antes de concluir
 que o buscador não melhora, verifique que o ponto de partida é o que você
 pensa que é.
 
+## Exp06/07: o veredito que quase mentiu
+
+Três frentes contra `A2(17,6) ∈ [260,340]` e `A2(18,6) ∈ [512,673]`:
+
+**Construções independentes** (lexicódigo, Gray, QR, BCH): nenhuma supera o
+publicado. Todas são **lineares**, e o recorde de 260 é não-linear.
+
+**Extensão por palavra extra**: fixado um `[17,8,6]`, procurei palavras
+adicionáveis. Resultado exato, vetorizado:
+
+```
+base QR       [17,8,6]: admissiveis = 0
+base lexicode [17,8,6]: admissiveis = 0
+```
+
+**Dois bugs corrigidos**, o segundo mais importante que o primeiro:
+
+1. O MIS devolvia conjunto não-independente (248 palavras onde o máximo era
+   ~4). Corrigido, com autovalidação do resultado.
+2. **O veredito ignorava o verificador.** A saída foi literalmente:
+
+```
+codigo final: 504 palavras -> INVALID dmin=2
+MELHOR: 504 -> RECORDE! supera 260
+```
+
+O verificador disse INVALID e a conclusão disse RECORDE, porque a comparação
+não consultava `vv.status`. Um pipeline pode verificar corretamente e ainda
+assim mentir na apresentação. Se eu tivesse lido só a segunda linha, teria
+anunciado um recorde de 504 num problema cujo upper bound é 340.
+
+Ver [`docs/05`](docs/05-a2-17-6-dois-bugs.md).
+
 ## Próximo
 
 O certificado precisa de um objeto mais forte que cliques: SDP/Lovász com

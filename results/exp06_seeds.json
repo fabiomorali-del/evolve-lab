@@ -1,0 +1,52 @@
+[
+  {
+    "n": 18,
+    "d": 6,
+    "seed": "lexicode",
+    "seed_size": 512,
+    "best": 512,
+    "best_from": "lexicode",
+    "published_lo": 512,
+    "tag": "empata"
+  },
+  {
+    "n": 18,
+    "d": 6,
+    "seed": "lexicode_gray",
+    "seed_size": 256,
+    "best": 265,
+    "best_from": "lexicode_gray+tabu(s=1)",
+    "published_lo": 512,
+    "tag": "abaixo (265 < 512)"
+  },
+  {
+    "n": 18,
+    "d": 6,
+    "seed": "qr",
+    "seed_size": 512,
+    "best": 512,
+    "best_from": "qr",
+    "published_lo": 512,
+    "tag": "empata"
+  },
+  {
+    "n": 17,
+    "d": 6,
+    "seed": "lexicode",
+    "seed_size": 256,
+    "best": 256,
+    "best_from": "lexicode",
+    "published_lo": 260,
+    "tag": "abaixo (256 < 260)"
+  },
+  {
+    "n": 17,
+    "d": 6,
+    "seed": "lexicode_gray",
+    "seed_size": 128,
+    "best": 166,
+    "best_from": "lexicode_gray+tabu(s=2)",
+    "published_lo": 260,
+    "tag": "abaixo (166 < 260)"
+  }
+]
