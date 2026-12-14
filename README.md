@@ -150,3 +150,47 @@ Ver [`docs/05`](docs/05-a2-17-6-tres-bugs.md).
 O certificado precisa de um objeto mais forte que cliques: SDP/Lovász com
 dual racional factível, ou Sherali–Adams nível k. **A máquina não muda; o
 objeto muda.**
+## A lei do 256: por que sete negativos eram um fato aritmético
+
+`A2(17,6) >= 260` com dmin 6. Todo código linear tem tamanho `2^k`:
+
+```
+2^8 = 256  <  260  <  512 = 2^9
+```
+
+**Nenhum código linear de comprimento 17 atinge 260.** O teto de lexicódigo, QR,
+BCH, `[I_k|A]` e de qualquer extensão deles é 256 — por estrutura, não por
+esforço. Família Z4+Gray também não escapa: `4^k`, e `4^4 = 256 < 260 < 1024`.
+
+**O controle de n=16 foi fechado por construção algébrica:**
+
+```
+Preparata estendido (m=3, GF(8), x^3+x+1):  256 palavras, dmin=6, VALID
+razao gerador/otimo = 1.0000
+```
+
+Condições: |X|,|Y| pares, `sum X = sum Y`, `sum X^3 + (sum X)^3 = sum Y^3`.
+
+**Teto do verificador (LP de Delsarte):**
+
+```
+A2(16,6)   [256,256]     LP = 256.0000   TIGHT
+A2(17,6)   [260,340]     LP = 425.5584   folga 165
+```
+
+Em n=16 o certificado é exato; em n=17 o gargalo é o gerador, não o bound.
+
+**A lei medida (exp17, 130 casos, zero violações):**
+
+```
+|A| + |B| = 256   para todo A contido em Preparata
+r=1 -> |B|=1   r=2 -> |B|=2   r=3 -> |B|=3   r=4 -> |B|=4
+```
+
+Preparata tem raio de cobertura 4, então remover uma palavra libera exatamente
+uma nova a distância >= 5. O total fica travado em 256. **A rota 260 exige um
+A fora da órbita de Preparata** — não basta ser não-linear.
+
+Ver [`docs/07`](docs/07-a-lei-do-256.md) e [`docs/06`](docs/06-o-teto-algebrico.md).
+
+## Precedente histórico

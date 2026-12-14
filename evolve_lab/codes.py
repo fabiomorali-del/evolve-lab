@@ -55,6 +55,13 @@ def verify_code(words: list[int], n: int, d: int) -> CodeVerdict:
     E o tipo de verificador que o projeto exige -- barato, deterministico,
     completo.
     """
+    if words is None:
+        return CodeVerdict("INVALID", 0, None, "codigo vazio")
+    # aceita lista, tupla, set ou ndarray (seeds.lexicode devolve ndarray)
+    if isinstance(words, np.ndarray):
+        words = [int(x) for x in words.ravel().tolist()]
+    else:
+        words = [int(x) for x in words]
     if not words:
         return CodeVerdict("INVALID", 0, None, "codigo vazio")
 
@@ -64,9 +71,13 @@ def verify_code(words: list[int], n: int, d: int) -> CodeVerdict:
 
     mask = (1 << n) - 1
     for w in words:
-        if w < 0 or (w & ~mask):
+        # int() antes da comparacao: se w for np.uint64, `w & ~mask` tenta
+        # converter o negativo ~mask para uint64 e levanta OverflowError
+        # (medido: lexicode(16,6) devolve uint64 -> crash em ~65536).
+        wi = int(w)
+        if wi < 0 or (wi & ~mask):
             return CodeVerdict("INVALID", m, None,
-                               f"palavra {w} nao cabe em {n} bits")
+                               f"palavra {wi} nao cabe em {n} bits")
 
     arr = np.array(words, dtype=np.uint64)
     dmin = n

@@ -1,0 +1,3077 @@
+{
+ "cover_radius": 4,
+ "results": [
+  {
+   "label": "removida 0",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    0
+   ]
+  },
+  {
+   "label": "removida 255",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    127
+   ]
+  },
+  {
+   "label": "removida 854",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    342
+   ]
+  },
+  {
+   "label": "removida 937",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    425
+   ]
+  },
+  {
+   "label": "removida 1379",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    355
+   ]
+  },
+  {
+   "label": "removida 1436",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    412
+   ]
+  },
+  {
+   "label": "removida 1594",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    570
+   ]
+  },
+  {
+   "label": "removida 1733",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    709
+   ]
+  },
+  {
+   "label": "removida 2357",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    309
+   ]
+  },
+  {
+   "label": "removida 2506",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    458
+   ]
+  },
+  {
+   "label": "removida 2668",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    620
+   ]
+  },
+  {
+   "label": "removida 2707",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    659
+   ]
+  },
+  {
+   "label": "removida 3161",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    1113
+   ]
+  },
+  {
+   "label": "removida 3238",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    1190
+   ]
+  },
+  {
+   "label": "removida 3855",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    1807
+   ]
+  },
+  {
+   "label": "removida 4080",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    2032
+   ]
+  },
+  {
+   "label": "removida 4472",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    376
+   ]
+  },
+  {
+   "label": "removida 4487",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    391
+   ]
+  },
+  {
+   "label": "removida 4637",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    541
+   ]
+  },
+  {
+   "label": "removida 4834",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    738
+   ]
+  },
+  {
+   "label": "removida 5198",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    1102
+   ]
+  },
+  {
+   "label": "removida 5297",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    1201
+   ]
+  },
+  {
+   "label": "removida 5924",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    1828
+   ]
+  },
+  {
+   "label": "removida 6107",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    2011
+   ]
+  },
+  {
+   "label": "removida 6187",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    2091
+   ]
+  },
+  {
+   "label": "removida 6356",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    2260
+   ]
+  },
+  {
+   "label": "removida 6977",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    2881
+   ]
+  },
+  {
+   "label": "removida 7102",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3006
+   ]
+  },
+  {
+   "label": "removida 7442",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3346
+   ]
+  },
+  {
+   "label": "removida 7661",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3565
+   ]
+  },
+  {
+   "label": "removida 7799",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3703
+   ]
+  },
+  {
+   "label": "removida 7816",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3720
+   ]
+  },
+  {
+   "label": "removida 8494",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    302
+   ]
+  },
+  {
+   "label": "removida 8657",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    465
+   ]
+  },
+  {
+   "label": "removida 8779",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    587
+   ]
+  },
+  {
+   "label": "removida 8884",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    692
+   ]
+  },
+  {
+   "label": "removida 9239",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    1047
+   ]
+  },
+  {
+   "label": "removida 9448",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    1256
+   ]
+  },
+  {
+   "label": "removida 10109",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    1917
+   ]
+  },
+  {
+   "label": "removida 10114",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    1922
+   ]
+  },
+  {
+   "label": "removida 10354",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    2162
+   ]
+  },
+  {
+   "label": "removida 10381",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    2189
+   ]
+  },
+  {
+   "label": "removida 11032",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    2840
+   ]
+  },
+  {
+   "label": "removida 11239",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3047
+   ]
+  },
+  {
+   "label": "removida 11588",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3396
+   ]
+  },
+  {
+   "label": "removida 11707",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3515
+   ]
+  },
+  {
+   "label": "removida 11809",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3617
+   ]
+  },
+  {
+   "label": "removida 11998",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3806
+   ]
+  },
+  {
+   "label": "removida 12389",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    4197
+   ]
+  },
+  {
+   "label": "removida 12442",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    4250
+   ]
+  },
+  {
+   "label": "removida 13107",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    4915
+   ]
+  },
+  {
+   "label": "removida 13260",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    5068
+   ]
+  },
+  {
+   "label": "removida 13577",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    5385
+   ]
+  },
+  {
+   "label": "removida 13814",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    5622
+   ]
+  },
+  {
+   "label": "removida 13904",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    5712
+   ]
+  },
+  {
+   "label": "removida 13999",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    5807
+   ]
+  },
+  {
+   "label": "removida 14687",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    6495
+   ]
+  },
+  {
+   "label": "removida 14752",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    6560
+   ]
+  },
+  {
+   "label": "removida 14854",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    6662
+   ]
+  },
+  {
+   "label": "removida 15097",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    6905
+   ]
+  },
+  {
+   "label": "removida 15420",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    7228
+   ]
+  },
+  {
+   "label": "removida 15555",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    7363
+   ]
+  },
+  {
+   "label": "removida 16234",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    8042
+   ]
+  },
+  {
+   "label": "removida 16277",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    8085
+   ]
+  },
+  {
+   "label": "removida 16667",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    283
+   ]
+  },
+  {
+   "label": "removida 16868",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    484
+   ]
+  },
+  {
+   "label": "removida 17009",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    625
+   ]
+  },
+  {
+   "label": "removida 17038",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    654
+   ]
+  },
+  {
+   "label": "removida 17453",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    1069
+   ]
+  },
+  {
+   "label": "removida 17618",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    1234
+   ]
+  },
+  {
+   "label": "removida 18248",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    1864
+   ]
+  },
+  {
+   "label": "removida 18359",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    1975
+   ]
+  },
+  {
+   "label": "removida 18503",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    2119
+   ]
+  },
+  {
+   "label": "removida 18616",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    2232
+   ]
+  },
+  {
+   "label": "removida 19234",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    2850
+   ]
+  },
+  {
+   "label": "removida 19421",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3037
+   ]
+  },
+  {
+   "label": "removida 19838",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3454
+   ]
+  },
+  {
+   "label": "removida 19841",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3457
+   ]
+  },
+  {
+   "label": "removida 19988",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3604
+   ]
+  },
+  {
+   "label": "removida 20203",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3819
+   ]
+  },
+  {
+   "label": "removida 20534",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    4150
+   ]
+  },
+  {
+   "label": "removida 20681",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    4297
+   ]
+  },
+  {
+   "label": "removida 21359",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    4975
+   ]
+  },
+  {
+   "label": "removida 21392",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    5008
+   ]
+  },
+  {
+   "label": "removida 21845",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    5461
+   ]
+  },
+  {
+   "label": "removida 21930",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    5546
+   ]
+  },
+  {
+   "label": "removida 22019",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    5635
+   ]
+  },
+  {
+   "label": "removida 22268",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    5884
+   ]
+  },
+  {
+   "label": "removida 22796",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    6412
+   ]
+  },
+  {
+   "label": "removida 23027",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    6643
+   ]
+  },
+  {
+   "label": "removida 23130",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    6746
+   ]
+  },
+  {
+   "label": "removida 23205",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    6821
+   ]
+  },
+  {
+   "label": "removida 23648",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    7264
+   ]
+  },
+  {
+   "label": "removida 23711",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    7327
+   ]
+  },
+  {
+   "label": "removida 24377",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    7993
+   ]
+  },
+  {
+   "label": "removida 24518",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    8134
+   ]
+  },
+  {
+   "label": "removida 24668",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    8284
+   ]
+  },
+  {
+   "label": "removida 24739",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    8355
+   ]
+  },
+  {
+   "label": "removida 25349",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    8965
+   ]
+  },
+  {
+   "label": "removida 25594",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    9210
+   ]
+  },
+  {
+   "label": "removida 25904",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    9520
+   ]
+  },
+  {
+   "label": "removida 26063",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    9679
+   ]
+  },
+  {
+   "label": "removida 26214",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    9830
+   ]
+  },
+  {
+   "label": "removida 26265",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    9881
+   ]
+  },
+  {
+   "label": "removida 26985",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    10601
+   ]
+  },
+  {
+   "label": "removida 27030",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    10646
+   ]
+  },
+  {
+   "label": "removida 27199",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    10815
+   ]
+  },
+  {
+   "label": "removida 27328",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    10944
+   ]
+  },
+  {
+   "label": "removida 27658",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    11274
+   ]
+  },
+  {
+   "label": "removida 27893",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    11509
+   ]
+  },
+  {
+   "label": "removida 28499",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    12115
+   ]
+  },
+  {
+   "label": "removida 28588",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    12204
+   ]
+  },
+  {
+   "label": "removida 28994",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    12610
+   ]
+  },
+  {
+   "label": "removida 29117",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    12733
+   ]
+  },
+  {
+   "label": "removida 29224",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    12840
+   ]
+  },
+  {
+   "label": "removida 29399",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    13015
+   ]
+  },
+  {
+   "label": "removida 29819",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    13435
+   ]
+  },
+  {
+   "label": "removida 29828",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    13444
+   ]
+  },
+  {
+   "label": "removida 30494",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    14110
+   ]
+  },
+  {
+   "label": "removida 30689",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    14305
+   ]
+  },
+  {
+   "label": "removida 30737",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    14353
+   ]
+  },
+  {
+   "label": "removida 30958",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    14574
+   ]
+  },
+  {
+   "label": "removida 31604",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    15220
+   ]
+  },
+  {
+   "label": "removida 31627",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    15243
+   ]
+  },
+  {
+   "label": "removida 32039",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    15655
+   ]
+  },
+  {
+   "label": "removida 32216",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    15832
+   ]
+  },
+  {
+   "label": "removida 32333",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    15949
+   ]
+  },
+  {
+   "label": "removida 32434",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    16050
+   ]
+  },
+  {
+   "label": "removida 33101",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    333
+   ]
+  },
+  {
+   "label": "removida 33202",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    434
+   ]
+  },
+  {
+   "label": "removida 33319",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    551
+   ]
+  },
+  {
+   "label": "removida 33496",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    728
+   ]
+  },
+  {
+   "label": "removida 33908",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    1140
+   ]
+  },
+  {
+   "label": "removida 33931",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    1163
+   ]
+  },
+  {
+   "label": "removida 34577",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    1809
+   ]
+  },
+  {
+   "label": "removida 34798",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    2030
+   ]
+  },
+  {
+   "label": "removida 34846",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    2078
+   ]
+  },
+  {
+   "label": "removida 35041",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    2273
+   ]
+  },
+  {
+   "label": "removida 35707",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    2939
+   ]
+  },
+  {
+   "label": "removida 35716",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    2948
+   ]
+  },
+  {
+   "label": "removida 36136",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3368
+   ]
+  },
+  {
+   "label": "removida 36311",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3543
+   ]
+  },
+  {
+   "label": "removida 36418",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3650
+   ]
+  },
+  {
+   "label": "removida 36541",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    3773
+   ]
+  },
+  {
+   "label": "removida 36947",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    4179
+   ]
+  },
+  {
+   "label": "removida 37036",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    4268
+   ]
+  },
+  {
+   "label": "removida 37642",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    4874
+   ]
+  },
+  {
+   "label": "removida 37877",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    5109
+   ]
+  },
+  {
+   "label": "removida 38207",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    5439
+   ]
+  },
+  {
+   "label": "removida 38336",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    5568
+   ]
+  },
+  {
+   "label": "removida 38505",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    5737
+   ]
+  },
+  {
+   "label": "removida 38550",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    5782
+   ]
+  },
+  {
+   "label": "removida 39270",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    6502
+   ]
+  },
+  {
+   "label": "removida 39321",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    6553
+   ]
+  },
+  {
+   "label": "removida 39472",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    6704
+   ]
+  },
+  {
+   "label": "removida 39631",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    6863
+   ]
+  },
+  {
+   "label": "removida 39941",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    7173
+   ]
+  },
+  {
+   "label": "removida 40186",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    7418
+   ]
+  },
+  {
+   "label": "removida 40796",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    8028
+   ]
+  },
+  {
+   "label": "removida 40867",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    8099
+   ]
+  },
+  {
+   "label": "removida 41017",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    8249
+   ]
+  },
+  {
+   "label": "removida 41158",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    8390
+   ]
+  },
+  {
+   "label": "removida 41824",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    9056
+   ]
+  },
+  {
+   "label": "removida 41887",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    9119
+   ]
+  },
+  {
+   "label": "removida 42330",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    9562
+   ]
+  },
+  {
+   "label": "removida 42405",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    9637
+   ]
+  },
+  {
+   "label": "removida 42508",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    9740
+   ]
+  },
+  {
+   "label": "removida 42739",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    9971
+   ]
+  },
+  {
+   "label": "removida 43267",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    10499
+   ]
+  },
+  {
+   "label": "removida 43516",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    10748
+   ]
+  },
+  {
+   "label": "removida 43605",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    10837
+   ]
+  },
+  {
+   "label": "removida 43690",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    10922
+   ]
+  },
+  {
+   "label": "removida 44143",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    11375
+   ]
+  },
+  {
+   "label": "removida 44176",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    11408
+   ]
+  },
+  {
+   "label": "removida 44854",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    12086
+   ]
+  },
+  {
+   "label": "removida 45001",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    12233
+   ]
+  },
+  {
+   "label": "removida 45332",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    12564
+   ]
+  },
+  {
+   "label": "removida 45547",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    12779
+   ]
+  },
+  {
+   "label": "removida 45694",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    12926
+   ]
+  },
+  {
+   "label": "removida 45697",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    12929
+   ]
+  },
+  {
+   "label": "removida 46114",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    13346
+   ]
+  },
+  {
+   "label": "removida 46301",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    13533
+   ]
+  },
+  {
+   "label": "removida 46919",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    14151
+   ]
+  },
+  {
+   "label": "removida 47032",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    14264
+   ]
+  },
+  {
+   "label": "removida 47176",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    14408
+   ]
+  },
+  {
+   "label": "removida 47287",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    14519
+   ]
+  },
+  {
+   "label": "removida 47917",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    15149
+   ]
+  },
+  {
+   "label": "removida 48082",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    15314
+   ]
+  },
+  {
+   "label": "removida 48497",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    15729
+   ]
+  },
+  {
+   "label": "removida 48526",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    15758
+   ]
+  },
+  {
+   "label": "removida 48667",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    15899
+   ]
+  },
+  {
+   "label": "removida 48868",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    16100
+   ]
+  },
+  {
+   "label": "removida 49258",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    16490
+   ]
+  },
+  {
+   "label": "removida 49301",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    16533
+   ]
+  },
+  {
+   "label": "removida 49980",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    17212
+   ]
+  },
+  {
+   "label": "removida 50115",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    17347
+   ]
+  },
+  {
+   "label": "removida 50438",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    17670
+   ]
+  },
+  {
+   "label": "removida 50681",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    17913
+   ]
+  },
+  {
+   "label": "removida 50783",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    18015
+   ]
+  },
+  {
+   "label": "removida 50848",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    18080
+   ]
+  },
+  {
+   "label": "removida 51536",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    18768
+   ]
+  },
+  {
+   "label": "removida 51631",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    18863
+   ]
+  },
+  {
+   "label": "removida 51721",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    18953
+   ]
+  },
+  {
+   "label": "removida 51958",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    19190
+   ]
+  },
+  {
+   "label": "removida 52275",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    19507
+   ]
+  },
+  {
+   "label": "removida 52428",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    19660
+   ]
+  },
+  {
+   "label": "removida 53093",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    20325
+   ]
+  },
+  {
+   "label": "removida 53146",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    20378
+   ]
+  },
+  {
+   "label": "removida 53537",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    20769
+   ]
+  },
+  {
+   "label": "removida 53726",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    20958
+   ]
+  },
+  {
+   "label": "removida 53828",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    21060
+   ]
+  },
+  {
+   "label": "removida 53947",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    21179
+   ]
+  },
+  {
+   "label": "removida 54296",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    21528
+   ]
+  },
+  {
+   "label": "removida 54503",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    21735
+   ]
+  },
+  {
+   "label": "removida 55154",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    22386
+   ]
+  },
+  {
+   "label": "removida 55181",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    22413
+   ]
+  },
+  {
+   "label": "removida 55421",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    22653
+   ]
+  },
+  {
+   "label": "removida 55426",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    22658
+   ]
+  },
+  {
+   "label": "removida 56087",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    23319
+   ]
+  },
+  {
+   "label": "removida 56296",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    23528
+   ]
+  },
+  {
+   "label": "removida 56651",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    23883
+   ]
+  },
+  {
+   "label": "removida 56756",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    23988
+   ]
+  },
+  {
+   "label": "removida 56878",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    24110
+   ]
+  },
+  {
+   "label": "removida 57041",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    24273
+   ]
+  },
+  {
+   "label": "removida 57719",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    24951
+   ]
+  },
+  {
+   "label": "removida 57736",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    24968
+   ]
+  },
+  {
+   "label": "removida 57874",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    25106
+   ]
+  },
+  {
+   "label": "removida 58093",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    25325
+   ]
+  },
+  {
+   "label": "removida 58433",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    25665
+   ]
+  },
+  {
+   "label": "removida 58558",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    25790
+   ]
+  },
+  {
+   "label": "removida 59179",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    26411
+   ]
+  },
+  {
+   "label": "removida 59348",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    26580
+   ]
+  },
+  {
+   "label": "removida 59428",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    26660
+   ]
+  },
+  {
+   "label": "removida 59611",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    26843
+   ]
+  },
+  {
+   "label": "removida 60238",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    27470
+   ]
+  },
+  {
+   "label": "removida 60337",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    27569
+   ]
+  },
+  {
+   "label": "removida 60701",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    27933
+   ]
+  },
+  {
+   "label": "removida 60898",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    28130
+   ]
+  },
+  {
+   "label": "removida 61048",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    28280
+   ]
+  },
+  {
+   "label": "removida 61063",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    28295
+   ]
+  },
+  {
+   "label": "removida 61455",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    28687
+   ]
+  },
+  {
+   "label": "removida 61680",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    28912
+   ]
+  },
+  {
+   "label": "removida 62297",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    29529
+   ]
+  },
+  {
+   "label": "removida 62374",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    29606
+   ]
+  },
+  {
+   "label": "removida 62828",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    30060
+   ]
+  },
+  {
+   "label": "removida 62867",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    30099
+   ]
+  },
+  {
+   "label": "removida 63029",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    30261
+   ]
+  },
+  {
+   "label": "removida 63178",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    30410
+   ]
+  },
+  {
+   "label": "removida 63802",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    31034
+   ]
+  },
+  {
+   "label": "removida 63941",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    31173
+   ]
+  },
+  {
+   "label": "removida 64099",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    31331
+   ]
+  },
+  {
+   "label": "removida 64156",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    31388
+   ]
+  },
+  {
+   "label": "removida 64598",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    31830
+   ]
+  },
+  {
+   "label": "removida 64681",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    31913
+   ]
+  },
+  {
+   "label": "removida 65280",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    32512
+   ]
+  },
+  {
+   "label": "removida 65535",
+   "size_A": 255,
+   "size_B": 1,
+   "total": 256,
+   "dmin": 6,
+   "status": "VALID",
+   "verdict": "abaixo (256)",
+   "B": [
+    32767
+   ]
+  }
+ ]
+}
