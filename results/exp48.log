@@ -1,0 +1,10 @@
+==============================================================================
+EXP48 -- deleted ancestors |C| = |N| - |A| + |D| (min-conflicts)
+==============================================================================
+|N| = 256  dmin = 6
+
+CONTROLE: NAO_CONVERGIU |A|=0 (240s)
+controle falhou -- nao extrapolo.
+  [FALHA] controle 260 com A vazio
+  => NAO FECHADO: falhou em controle 260 com A vazio
+EXIT=2

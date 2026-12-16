@@ -150,6 +150,55 @@ Ver [`docs/05`](docs/05-a2-17-6-tres-bugs.md).
 O certificado precisa de um objeto mais forte que cliques: SDP/Lovász com
 dual racional factível, ou Sherali–Adams nível k. **A máquina não muda; o
 objeto muda.**
+## Por que n=16 fica em 260: o ingrediente não existe
+
+O paper é **five-coordinate switching**: escolhe-se `K` de peso 6 em `ker H`
+(na primeira metade), `T` = 5 pontos de `K`, e o mapa cíclico em `Z/5Z`
+
+    f(∅)=0,  f({a})=a+1,  f({a,a+1})=a+2,  f({a,a+2})=a+3
+
+isto dá `|C| = M + M/32`. Para n=16, `M = 256` ⇒ `|C| = 264`, se existisse `K`.
+
+**Medido, exaustivo:** em m=3, `ker H = RM(1,4)` — linear, rank 5, espectro
+`{0:1, 8:30, 16:1}`, Griesmer tight (`8+4+2+1+1 = 16`). Peso mínimo **8**.
+Não existe palavra de peso 6 ⇒ **`K` não existe** ⇒ a família uniforme é vazia
+em n=16. Medido também para m=4..7 (existe em todos, `48/992/20160/341376`), o
+que localiza o limiar `m ≥ 5` do paper como **estrutural**.
+
+### Mas "sem K" não basta: varri todos os 4368 T
+
+Sem exigir `K`, testei todo `T ⊆ [16], |T|=5` no esquema cíclico, por força bruta:
+
+```
+4368 casos:  |C| = 264 em todos  ·  dmin = 4 em todos  ·  zero sobreposições
+violações:   sigma×sigma (cond 1)   e   Dbar×N\E (cond 3)
+```
+
+Em n=16 os dois obstáculos que `K` e a *cap condition* existem para evitar estão
+**ambos ativos em todo T**. A condição (2) do Lemma 2.2 nunca falha — coerente
+com o argumento do IAS (`|∩Ag| = 8+c ≥ 9`).
+
+### E com deleted ancestors? Custo 38, não 3
+
+A pergunta que o paper **não** cobre (Seção A: *"do NOT cover additional optional
+switches, deleted ancestors, or other hole sets"*): quantas palavras eu
+
+    |C| = 264 − (deleções forçadas)
+
+cenas. Precisa de ≤ 3. Medido em todos os 4368 T:
+
+```
+deleções mínimas:  {38: 1152,  40: 1680,  44: 1536}
+melhor:  T = (0,1,2,5,8) → |A3| = 8, vertex cover = 30, união = 38
+         |C| = 264 − 38 = 226
+```
+
+**38 ≫ 3. O esquema cíclico em n=16 é estruturalmente inviável, não um caso que
+faltou orçamento.** Para comparação, o 260 do paper é uma construção geométrica
+completamente diferente (72 switches + 4 buracos), não esta.
+
+Ver [`docs/14`](docs/14-teto-do-modelo-de-grauman.md) e [`docs/15`](docs/15-five-coordinate-em-m3.md).
+
 ## O teto do modelo de Grauman é 260 — e a razão é exata
 
 `Ker_tr(N)` (kernel de tradução do NR geométrico) tem **32 elementos, dim 5**:

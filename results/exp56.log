@@ -1,0 +1,8 @@
+==============================================================================
+EXP56 -- classificacao das violacoes de dmin por tipo
+==============================================================================
+casos com dmin>=5: 0
+tipos de violacao (amostra dos 8 primeiros pares por T):
+  a:sigma+b:sigma: 20440
+  a:Dbar+b:N\E: 13335
+  a:N\E+b:Dbar: 1169

@@ -1,0 +1,24 @@
+==============================================================================
+EXP57 -- 5-coord switching + deleted ancestors em n=16
+==============================================================================
+|P|=256 |N|=256 dmin(N)=6
+
+tempo 15s
+distribuicao de CUSTO (delecoes necessarias): {38: 1152, 40: 1680, 44: 1536}
+
+MELHOR T = (0, 1, 2, 5, 8)
+  |A3| (Dbar x N\E) = 8
+  vertex cover minimo das contracoes = 30
+  uniao = 38  ->  |C| = 264 - 38 = 226
+
+  [OK ] varredura dos 4368 T completa
+  [FALHA] custo minimo de delecao <= 3
+  [FALHA] codigo final verificado dmin>=5 e |C|>=261
+  [FALHA] A(16,5) >= 261
+  metricas medidas:
+    custo_min = 38
+    |C| = 226
+    hist = {40: 1680, 44: 1536, 38: 1152}
+    segundos = 14.7
+  => NAO FECHADO: falhou em custo minimo de delecao <= 3, codigo final verificado dmin>=5 e |C|>=261, A(16,5) >= 261
+EXIT=2

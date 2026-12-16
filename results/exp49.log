@@ -1,0 +1,17 @@
+==============================================================================
+EXP49 -- deleted ancestors com exp44.min_conflicts (nao reimplementado)
+==============================================================================
+|N| = 256  dmin = 6
+
+CONTROLE: SAT |A|=0 (65s)
+  |C| = 260  dmin = 5
+  CONTROLE: OK (260)
+
+|Ker_tr| = 32   peso-8: 30
+ |D|  |E4|  |A|   |C|  dmin  status
+------------------------------------------------------------------------------
+   5    81    0     ?     ?  nao convergiu (31 conflitos restantes) (144s)
+   6    92    0     ?     ?  nao convergiu (50 conflitos restantes) (167s)
+   8   112    0     ?     ?  nao convergiu (148 conflitos restantes) (231s)
+  10   125    0     ?     ?  nao convergiu (227 conflitos restantes) (260s)
+EXIT=143

@@ -1,0 +1,11 @@
+==============================================================================
+EXP47 -- breakout + deleted ancestors (A = dominio vazio)
+==============================================================================
+|N| = 256  dmin = 6
+
+CONTROLE: status=NAO_CONVERGIU |A|=0 (180s)
+
+controle falhou -- nao extrapolo.
+  [FALHA] controle 260 com A vazio
+  => NAO FECHADO: falhou em controle 260 com A vazio
+EXIT=2

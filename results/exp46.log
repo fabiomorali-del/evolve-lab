@@ -1,0 +1,13 @@
+==============================================================================
+EXP46 -- DELETED ANCESTORS: |C| = |N| - |A| + |D|
+==============================================================================
+|N| = 256  dmin = 6
+
+CONTROLE (D do paper, |E4|=72): SAT |A|=1 (20s)
+  |C| = 259  dmin = 5
+  CONTROLE: FALHOU
+
+controle falhou -- nao extrapolo.
+  [FALHA] controle 260 com A vazio
+  => NAO FECHADO: falhou em controle 260 com A vazio
+EXIT=2
