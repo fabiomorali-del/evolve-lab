@@ -39,7 +39,7 @@ Simplificação que uso: como `dmin(C₀) ≥ 6` e `dmin(C₁) ≥ 6` **já** im
 
 > **(1)** Se `D` é **linear** de comprimento 16 com `dmin ≥ 5`, então `G₅(D)` é bipartido automaticamente: `f(x) = peso(x) mod 2` separa, pois todo vetor de peso exatamente 5 tem paridade ímpar. Logo todo `[16,k,≥5]` linear dá um código `(17, 2^k, 6)`.
 >
-> **(2)** Griesmer para `[16,9,5]` exige `Σᵢ₌₀⁸ ⌈5/2ⁱ⌉ = 5+3+2+2+1+1+1+1+1 = 17 > 16`. **Não existe `[16,9,5]`.**
+> **(2)** CORRIGIDO (2026-12-16): `[16,9,5]` NÃO é excluído por Griesmer — a soma `Σᵢ₌₀⁸ ⌈5/2ⁱ⌉ = 5+3+2+1+1+1+1+1+1 = 16 = n`, exatamente no limite. O que Griesmer exclui é `[16,9,6]` (`5→6`: soma 17) e `[16,10,5]` (soma 17). Portanto a frase antiga "não existe [16,9,5]" era um erro aritmético (termo `⌈5/4⌉=2`). Consequência: um código linear `[16,9,5]` (512 palavras) NÃO está descartado *a priori* — é compatível com a não-existência conhecida de [16,9,5]? (a conferir na tabela de códigos lineares; `kmax(16,5)` para códigos lineares). O `kmax = n−7` citado antes também vinha do mesmo erro e deve ser re-derivado.
 
 Medido nesta sessão (`exp11`, Delsarte LP):
 

@@ -1,0 +1,43 @@
+==============================================================================
+EXP67 -- hierarquia de quocientes: busca de clique alvo
+==============================================================================
+K = RM(1,4)  32 palavras  base 5
+
+--- j=5: 1 subespacos distintos, alvo omega=9 (|C|=288) ---
+  sub0: |K'|=32 cosets=2048 |D|=476 dens=0.073
+  j=5: melhor omega=8 |C|=256 dmin_verificado=6  (1s)
+
+--- j=4: 5 subespacos distintos, alvo omega=17 (|C|=272) ---
+  sub0: |K'|=16 cosets=4096 |D|=2069 dens=0.419
+  sub1: |K'|=16 cosets=4096 |D|=2069 dens=0.419
+  j=4: melhor omega=16 |C|=256 dmin_verificado=5  (16s)
+
+--- j=3: 10 subespacos distintos, alvo omega=33 (|C|=264) ---
+  sub0: |K'|=8 cosets=8192 |D|=5913 dens=0.700
+  sub1: |K'|=8 cosets=8192 |D|=5913 dens=0.700
+  j=3: melhor omega=25 |C|=200 dmin_verificado=5  (48s)
+
+--- j=2: 10 subespacos distintos, alvo omega=66 (|C|=264) ---
+  sub0: |K'|=4 cosets=16384 |D|=13971 dens=0.847
+  sub1: |K'|=4 cosets=16384 |D|=13971 dens=0.847
+  j=2: melhor omega=64 |C|=256 dmin_verificado=5  (179s)
+
+--- j=1: 5 subespacos distintos, alvo omega=131 (|C|=262) ---
+  sub0: |K'|=2 cosets=32768 |D|=30286 dens=0.923
+  sub1: |K'|=2 cosets=32768 |D|=30286 dens=0.923
+  j=1: melhor omega=81 |C|=162 dmin_verificado=5  (333s)
+
+total 578s
+MELHOR: |C| = 256 em j=None
+
+  [FALHA] controle j=5 reproduz 256
+  [OK ] todos os niveis deram codigo com dmin>=5
+  [FALHA] algum nivel supera 260
+  metricas medidas:
+    por_nivel = [{'j': 5, 'omega': 8, '|C|': 256, 'dmin': 6}, {'j': 4, 'omega': 16, '|C|': 256, 'dmin': 5}, {'j': 3, 'omega': 25, '|C|': 200, 'dmin': 5}, {'j': 2, 'omega': 64, '|C|': 256, 'dmin': 5}, {'j': 1, 'omega': 81, '|C|': 162, 'dmin': 5}]
+    melhor = 256
+    melhor_j = None
+    segundos = 577.8
+  => NAO FECHADO: falhou em controle j=5 reproduz 256, algum nivel supera 260
+resultados: /home/fabio/evolve-lab/results/hierarquia_v2.json
+EXIT=2

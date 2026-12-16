@@ -1,0 +1,42 @@
+============================================================================
+EXP62 -- quociente F2^16/RM(1,4) com PESO DE COSET correto
+============================================================================
+|N| = 256  dmin(N) = 6
+|K| = 32 (RM(1,4), [16,5,8])
+cosets: 2048  raio de cobertura = 6
+distribuicao do PESO do coset: {0: 1, 1: 16, 2: 120, 3: 560, 4: 875, 5: 448, 6: 28}
+
+matriz de adjacencia (peso de coset correto)...
+  grau: max=476 mediana=476 soma=487424 arestas
+
+controle: N ocupa 8 cosets, clique completa = True
+
+clique maximo exato...
+  clique 4
+  clique 8
+  (limite de nos)
+
+nos: 60000001  (896s)
+CLIQUE MAXIMO = 8 cosets  ->  |C| = 256
+codigo: 256 palavras  dmin(bruto) = 5
+
+Griesmer: [16,9,5] nao existe -> nenhum SUBGRUPO de 16 cosets.
+clique medido = 8; se < 16, nenhum codigo uniao de cosets de RM(1,4) chega a 512.
+
+  [OK ] peso de coset tem raio 6 (RM(1,4))
+  [OK ] N reproduzido como clique de 8
+  [OK ] clique maximo foi calculado
+  [OK ] codigo verificado com dmin >= 5
+  [FALHA] supera 260 (nao-linear em RM(1,4))
+  metricas medidas:
+    clique = 8
+    |C| = 256
+    dmin = 5
+    raio_cobertura = 6
+    dist_peso = {0: 1, 1: 16, 2: 120, 3: 560, 4: 875, 5: 448, 6: 28}
+    arestas = 487424
+    grau_mediano = 476
+    segundos = 895.9
+  => NAO FECHADO: falhou em supera 260 (nao-linear em RM(1,4))
+resultados: /home/fabio/evolve-lab/results/quociente_v2.json
+EXIT=2

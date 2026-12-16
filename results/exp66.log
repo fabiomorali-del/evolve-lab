@@ -1,0 +1,14 @@
+==============================================================================
+EXP66 -- hierarquia de quocientes por subcodigos de RM(1,4)
+==============================================================================
+K = RM(1,4): 32 palavras, dmin=8
+base de K: 5 vetores, span=32
+
+--- j=5: 1 subespacos ---
+    |K'|=32 cosets=2048 |D|=476 raio=6
+    omega_local=7 -> omega=8 |C|=256 nos=2135
+  j=5: melhor |C| = 256 (omega=8)  0s
+    verificacao por forca bruta: |C|=256 dmin=5
+
+--- j=4: 5 subespacos ---
+EXIT=143

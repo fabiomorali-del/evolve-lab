@@ -1,0 +1,43 @@
+==============================================================================
+EXP63 -- omega(Cayley F2^16/RM(1,4)) exato via omega(G[N(0)])
+==============================================================================
+|N| = 256  dmin(N) = 6   |K| = 32
+cosets 2048  raio 6  max peso 6
+dist peso do coset: {0: 1, 1: 16, 2: 120, 3: 560, 4: 875, 5: 448, 6: 28}
+|N(0)| = |D| = 476  (esperado 476 = 448 + 28)
+coset identidade = 0
+grafo local: 476 vertices, arestas = 8232, grau mediano = 24
+
+N ocupa 8 cosets; contem o identidade: False
+controle (7 vizinhos de N mutuamente adjacentes): False
+
+max clique em G[N(0)] (Tomita, coloracao)...
+  clique local 7 -> total 8
+  nos: 2135  (1s)
+
+omega(Cayley) = 8   ->  |C| = 32*8 = 256
+clique local reconstruido: 7 cosets + o identidade
+
+CODIGO: 256 palavras  dmin(forca bruta) = 5
+verificacao independente (matriz 256x256): dmin = 5
+
+TEOREMA (se omega = 8): nenhuma uniao de cosets de RM(1,4) em F2^16 tem mais de 256 palavras com dmin >= 5.
+MEDIDO: omega = 8 -> maximo desta familia = 256
+
+  [OK ] raio de cobertura 6 (RM(1,4))
+  [OK ] |N(0)| = 476
+  [FALHA] controle: N e' clique de 8 contendo 0
+  [OK ] clique contendo 0 foi decidido
+  [OK ] codigo verificado dmin >= 5
+  [FALHA] supera 260 (>= 288)
+  metricas medidas:
+    omega = 8
+    |C| = 256
+    dmin = 5
+    dmin_indep = 5
+    |N(0)| = 476
+    dist_peso = {0: 1, 1: 16, 2: 120, 3: 560, 4: 875, 5: 448, 6: 28}
+    segundos = 1.2
+  => NAO FECHADO: falhou em controle: N e' clique de 8 contendo 0, supera 260 (>= 288)
+resultados: /home/fabio/evolve-lab/results/omega_quociente.json
+EXIT=2

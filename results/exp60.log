@@ -1,0 +1,51 @@
+==============================================================================
+EXP60 -- A(16,5) como clique no quociente F2^16 / RM(1,4)
+==============================================================================
+|N| = 256  dmin(N) = 6
+|Ker_tr(N)| = 32  dim = 5
+pesos em K: [0, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 16]
+dmin(K) = 8
+cosets: 2048  (esperado 2^11 = 2048)
+distribuicao do peso do lider: {0: 1, 1: 11, 2: 55, 3: 165, 4: 330, 5: 462, 6: 462, 7: 330, 8: 165, 9: 55, 10: 11, 11: 1}
+raio de cobertura de K = 11
+
+construindo matriz de adjacencia 2048x2048...
+  graus: max=1486 mediana=1486
+
+N ocupa 8 cosets  (esperado 8)
+  os 8 cosets de N sao mutuamente adjacentes (d>=5): True
+  d(A,B) minimo entre os 8 cosets de N = 6 (dmin(N)=6)
+
+candidatos (TODOS os 2048 cosets): 2048
+  verifica: 0 e adjacente a 1486 cosets
+coset identidade: 0, presente em cand: True
+  clique 11: [np.int64(0), np.int64(31), np.int64(628), np.int64(933), np.int64(1018), np.int64(1212), np.int64(1368), np.int64(1527), np.int64(1670), np.int64(1737), np.int64(1835)]
+  clique 12: [np.int64(0), np.int64(31), np.int64(236), np.int64(625), np.int64(933), np.int64(1018), np.int64(1368), np.int64(1527), np.int64(1596), np.int64(1670), np.int64(1737), np.int64(1835)]
+  clique 13: [np.int64(0), np.int64(31), np.int64(236), np.int64(625), np.int64(933), np.int64(1018), np.int64(1368), np.int64(1527), np.int64(1596), np.int64(1682), np.int64(1737), np.int64(1835), np.int64(1862)]
+  clique 14: [np.int64(0), np.int64(31), np.int64(236), np.int64(625), np.int64(838), np.int64(933), np.int64(1018), np.int64(1368), np.int64(1422), np.int64(1527), np.int64(1596), np.int64(1682), np.int64(1737), np.int64(1835)]
+  clique 15: [np.int64(0), np.int64(31), np.int64(429), np.int64(458), np.int64(764), np.int64(870), np.int64(915), np.int64(1210), np.int64(1372), np.int64(1527), np.int64(1589), np.int64(1618), np.int64(1737), np.int64(1835), np.int64(1924)]
+  clique 16: [np.int64(0), np.int64(31), np.int64(429), np.int64(458), np.int64(678), np.int64(839), np.int64(888), np.int64(913), np.int64(1134), np.int64(1208), np.int64(1527), np.int64(1589), np.int64(1618), np.int64(1737), np.int64(1835), np.int64(1950)]
+
+nos visitados: 3000001  (13s)
+
+CODIGO: 16 cosets x 32 = 512 palavras
+  dmin por forca bruta = 2
+
+  [OK ] K = Ker_tr(N) tem dmin 8
+  [OK ] quociente tem 2048 cosets
+  [OK ] N reproduzido como 8 cosets mutualmente d>=5
+  [OK ] clique maximo encontrado >= 9
+  [FALHA] codigo final verificado dmin>=5
+  [FALHA] A(16,5) >= 288 (9 cosets)
+  [FALHA] A(16,5) >= 261 (supera 260)
+  metricas medidas:
+    clique = 16
+    |C| = 512
+    dmin = 2
+    dminK = 8
+    raio_cobertura = 11
+    cosets_com_lider_>=5 = 2048
+    dist_lider = {0: 1, 1: 11, 2: 55, 3: 165, 4: 330, 5: 462, 6: 462, 7: 330, 8: 165, 9: 55, 10: 11, 11: 1}
+    segundos = 12.8
+  => NAO FECHADO: falhou em codigo final verificado dmin>=5, A(16,5) >= 288 (9 cosets), A(16,5) >= 261 (supera 260)
+resultados: /home/fabio/evolve-lab/results/clique_quociente.json
