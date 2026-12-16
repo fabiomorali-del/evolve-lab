@@ -1,0 +1,42 @@
+============================================================================
+EXP35 -- A2(16,5): construir D com dmin>=5 e ver se passa de 260
+============================================================================
+
+fase 0: semente = Preparata (dmin 6 => tambem dmin >= 5)
+  |P| = 256 (dmin=6) == A2(16,5) >= 256
+
+fase 1: greedy multi-restart (referencia)
+  restart 0: 124 palavras (dmin=5)  (0s)
+  restart 1: 122 palavras (dmin=5)  (0s)
+  restart 2: 123 palavras (dmin=5)  (0s)
+  restart 3: 126 palavras (dmin=5)  (0s)
+
+fase 2: busca local 1-por-2 no melhor (256)
+  rodada 0: 256 palavras (256 unicas, dmin=6)  (50s)
+  rodada 1: 256 palavras (256 unicas, dmin=6)  (102s)
+  rodada 2: 256 palavras (256 unicas, dmin=6)  (152s)
+  rodada 3: 256 palavras (256 unicas, dmin=6)  (202s)
+  rodada 4: 256 palavras (256 unicas, dmin=6)  (258s)
+  rodada 5: 256 palavras (256 unicas, dmin=6)  (319s)
+
+MELHOR D: 256 palavras, dmin=6
+
+fase 3: G5(D) e bipartido?
+  bipartido: True
+  codigo de 17 bits: 256 palavras, dmin=6 (|C0|=256, |C1|=0)
+
+  [OK ] D com dmin >= 5 verificado por forca bruta
+  [FALHA] |D| > 256 (supera o teto da familia linear)
+  [FALHA] A2(16,5) >= 260 confirmado
+  [OK ] G5 bipartido neste D
+  [FALHA] codigo (17, >=260, 6) verificado
+  metricas medidas:
+    |D| = 256
+    dmin_D = 6
+    bipartido = True
+    |codigo_17| = 256
+    dmin_17 = 6
+    segundos = 319.2
+  => NAO FECHADO: falhou em |D| > 256 (supera o teto da familia linear), A2(16,5) >= 260 confirmado, codigo (17, >=260, 6) verificado
+resultados: /home/fabio/evolve-lab/results/a2_16_5.json
+EXIT=2

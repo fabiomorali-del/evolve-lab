@@ -1,0 +1,34 @@
+============================================================================
+EXP32 -- multifatoracao: 10 operadores exoticos x multiverso
+============================================================================
+
+geracoes: 84   tempo: 242s
+MELHOR: 256 palavras, dmin exaustivo = 6
+  |C0|=256  |C1|=0
+
+CONTRIBUICAO POR OPERADOR (soma sobre mundos):
+  add_C0      :     3544 tentativas
+  add_C1      :     3380 tentativas
+  drop_C0     :    45790 tentativas
+  drop_C1     :    39552 tentativas
+  move_C0_C1  :    48263 tentativas
+  move_C1_C0  :    41765 tentativas
+  swap_C0     :    53935 tentativas
+  swap_C1     :    45973 tentativas
+  add_pair    :    96117 tentativas
+  isometry    :     2134 tentativas
+
+  [OK ] codigo final verificado com dmin >= 6
+  [FALHA] tamanho >= 260
+  [OK ] tamanho == |C0| + |C1| consistentes
+  metricas medidas:
+    tamanho = 256
+    dmin = 6
+    gap_para_260 = 4
+    mundos = 8
+    geracoes = 84
+  => NAO FECHADO: falhou em tamanho >= 260
+resultados: /home/fabio/evolve-lab/results/multiverso.json
+
+Melhor 256, faltam 4 para 260.
+EXIT=2

@@ -1,0 +1,28 @@
+============================================================================
+EXP31 -- |C0|+|C1| com dmin>=6 em ambas e dist cruzada >=5
+============================================================================
+precomputando distancias...
+
+  r  |C0|   |C1|  total  gap p/ 260
+  4   252      4    256           4   (0s)
+  8   248      8    256           4   (1s)
+ 16   240     16    256           4   (1s)
+ 24   232     24    256           4   (1s)
+ 32   224     32    256           4   (1s)
+ 48   208     47    255           5   (2s)
+ 64   192     55    247          13   (2s)
+ 96   160     90    250          10   (2s)
+128   128    128    256           4   (2s)
+
+  [OK ] todos os totais tem codigo (17, total, 6) valido
+  [FALHA] total >= 260 alcançado
+  [FALHA] existe alavancagem |C1| > r em algum r
+  metricas medidas:
+    melhor_total = 256
+    gap = 4
+  => NAO FECHADO: falhou em total >= 260 alcançado, existe alavancagem |C1| > r em algum r
+resultados: /home/fabio/evolve-lab/results/dois_codigos.json
+
+Melhor total 256, faltam 4.
+A alavancagem medida diz quantos candidatos cada remocao compra.
+EXIT=2

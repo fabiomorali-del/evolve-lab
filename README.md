@@ -150,6 +150,59 @@ Ver [`docs/05`](docs/05-a2-17-6-tres-bugs.md).
 O certificado precisa de um objeto mais forte que cliques: SDP/Lovász com
 dual racional factível, ou Sherali–Adams nível k. **A máquina não muda; o
 objeto muda.**
+## A2(17,6) não cede a busca — e nove bugs de verificação
+
+Nove famílias de busca distintas param em **256**:
+
+| Experimento | Método | Melhor |
+|---|---|---|
+| `exp30` | grafo-5 bipartido, greedy | 147 |
+| `exp31` | dois códigos, dmin 6 + cruzada 5 | 256 (alavancagem 1.0) |
+| `exp32` | 10 operadores × 8 mundos × 84 gerações | 256 |
+| `exp34` | tabu com contabilidade verificada | 81 |
+| `exp35` | A₂(16,5) com semente Preparata | 256 |
+
+**Álgebra bate busca** neste problema, por larga margem.
+
+### A redução exata
+
+> `A₂(17,6) ≥ N` ⟺ existe `D ⊆ F₂¹⁶` com `dmin(D) ≥ 5`, `|D| = N`, e o grafo
+> dos pares a distância **exatamente 5** bipartido.
+
+Simplifica para: maximizar `|C₀|+|C₁|` com `dmin(C₀), dmin(C₁) ≥ 6` e
+`dist(C₀,C₁) ≥ 5`.
+
+### Por que a família linear trava em 256 (teorema, não falha de busca)
+
+Se `D` é **linear** com `dmin ≥ 5`, o grafo-5 é bipartido automaticamente
+(`f(x) = peso(x) mod 2`). Então todo `[16,k,≥5]` linear dá `(17, 2^k, 6)`.
+E Griesmer proíbe `[16,9,5]`: `5+3+2+2+1+1+1+1+1 = 17 > 16`. Logo o máximo
+linear é `2⁸ = 256`, **por teorema**.
+
+Delsarte medido: `A₂(16,5) ≤ 426`, `A₂(17,6) ≤ 426`. O espaço entre 256 e 426
+é onde 260 viveria.
+
+### Os nove bugs e as três classes
+
+| Classe | Assinatura | Defesa |
+|---|---|---|
+| Sentinela colide com o teste | `dmin=99` (vazio) passa em `>= 6` | sentinela impossível de satisfazer a condição |
+| Contabilidade sem autoteste | incremental diverge do real | `autoteste()` contra força bruta |
+| Limite silencioso | "falhou" quando é "não testei" | separar infactível / timeout / truncado |
+
+O mais instrutivo: `np.fill_diagonal(D[:, :ch.size], 99)` zerava a diagonal só
+do primeiro bloco — para `s>0` a diagonal cai em `D[i, s+i]`, e `D[i,i]=0`
+contaminava o mínimo. **Preparata (`dmin=6`) era reportado com `dmin=0`.**
+Estava em quatro arquivos, mesma linha copiada.
+
+Nenhum dos nove foi achado por revisão de código — todos por verificador
+independente. E em três casos o verificador acusou **código correto como
+errado**, o que foi o que revelou o bug no próprio verificador.
+
+> Um verificador que nunca falha não é verificador, é decoração.
+
+Ver [`docs/12`](docs/12-a2-17-6-nao-cede.md).
+
 ## A lei do 256 era otimalidade — e otimalidade gera um invariante novo
 
 Passei a sessão provando `|A| + |B| = 256` com cliques, ILP e absorção. Tudo

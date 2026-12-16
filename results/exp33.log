@@ -1,0 +1,28 @@
+============================================================================
+EXP33 -- busca tabu nao-linear: |D| -> 260 em F2^16
+============================================================================
+  seed= 0: total=1936 verificado=1936 dmin=0 [DMIN BAIXO] it=2008 (1s) (1s)
+  seed= 1: total=1878 verificado=1878 dmin=0 [DMIN BAIXO] it=1995 (1s) (3s)
+  seed= 2: total=2053 verificado=2053 dmin=0 [DMIN BAIXO] it=2161 (1s) (4s)
+  seed= 3: total=2159 verificado=2159 dmin=0 [DMIN BAIXO] it=2278 (1s) (5s)
+  seed= 4: total=1984 verificado=1984 dmin=0 [DMIN BAIXO] it=2059 (1s) (7s)
+  seed= 5: total=2391 verificado=2391 dmin=0 [DMIN BAIXO] it=2612 (1s) (8s)
+  seed= 6: total=1672 verificado=1672 dmin=0 [DMIN BAIXO] it=1791 (1s) (10s)
+  seed= 7: total=1904 verificado=1904 dmin=0 [DMIN BAIXO] it=2013 (1s) (11s)
+  seed= 8: total=2049 verificado=2049 dmin=0 [DMIN BAIXO] it=2192 (1s) (12s)
+  seed= 9: total=2311 verificado=2311 dmin=0 [DMIN BAIXO] it=2522 (1s) (14s)
+
+MELHOR GLOBAL: 0 palavras, dmin exaustivo=99
+
+  [OK ] codigo final verificado dmin >= 6
+  [FALHA] tamanho >= 260
+  [FALHA] supera o teto linear de 256 (Griesmer)
+  metricas medidas:
+    tamanho = 0
+    dmin = 99
+    gap = 260
+  => NAO FECHADO: falhou em tamanho >= 260, supera o teto linear de 256 (Griesmer)
+resultados: /home/fabio/evolve-lab/results/tabu_naolinear.json
+
+Melhor 0, faltam 260. Fronteira medida.
+EXIT=2

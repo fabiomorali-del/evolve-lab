@@ -1,0 +1,30 @@
+============================================================================
+EXP34 -- tabu nao-linear com contabilidade verificada
+============================================================================
+autoteste da contabilidade:
+  AUTOTESTE OK: incremental == 2*forca bruta (886 == 886)
+  seed= 0: total= 77 verificado= 77 dmin=6 [OK] it=49892 (30s) (31s)
+  seed= 1: total= 81 verificado= 81 dmin=6 [OK] it=47282 (30s) (62s)
+  seed= 2: total= 75 verificado= 75 dmin=6 [OK] it=47873 (30s) (92s)
+  seed= 3: total= 73 verificado= 73 dmin=6 [OK] it=51366 (30s) (123s)
+  seed= 4: total= 77 verificado= 77 dmin=6 [OK] it=52744 (30s) (154s)
+  seed= 5: total= 77 verificado= 77 dmin=6 [OK] it=52560 (30s) (185s)
+  seed= 6: total= 73 verificado= 73 dmin=6 [OK] it=49696 (30s) (215s)
+  seed= 7: total= 72 verificado= 72 dmin=6 [OK] it=48000 (30s) (246s)
+  seed= 8: total= 72 verificado= 72 dmin=6 [OK] it=50364 (30s) (277s)
+  seed= 9: total= 75 verificado= 75 dmin=6 [OK] it=49674 (30s) (308s)
+
+MELHOR: 81 palavras, dmin exaustivo=6
+  |C0|=43  |C1|=38
+
+  [OK ] contabilidade concordou com forca bruta
+  [OK ] codigo final verificado dmin >= 6
+  [FALHA] tamanho >= 260
+  [FALHA] supera teto linear 256 (Griesmer)
+  metricas medidas:
+    tamanho = 81
+    dmin = 6
+    gap = 179
+  => NAO FECHADO: falhou em tamanho >= 260, supera teto linear 256 (Griesmer)
+resultados: /home/fabio/evolve-lab/results/tabu_v2.json
+EXIT=2
