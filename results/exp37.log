@@ -1,0 +1,25 @@
+============================================================================
+EXP37 -- switching POR PALAVRA (f(w) individual)
+============================================================================
+Preparata: |P|=256 dmin=6
+buraco no P original: 0
+  A_peso      : |D|=256 dmin= 4 buracos=    0  (dmin < 5, descartado)
+  B_hash      : |D|=256 dmin= 4 buracos=   11  (dmin < 5, descartado)
+  C_pop       : |D|=256 dmin= 4 buracos=    1  (dmin < 5, descartado)
+  D_peso2     : |D|=256 dmin= 2 buracos=  220  (dmin < 5, descartado)
+  E_rand1     : |D|=256 dmin= 4 buracos=    4  (dmin < 5, descartado)
+  F_peso_shift: |D|=256 dmin= 4 buracos=    0  (dmin < 5, descartado)
+
+MELHOR D: 256 palavras, dmin=6
+
+  [OK ] D verificado dmin >= 5
+  [FALHA] |D| > 256
+  [FALHA] A(16,5) >= 260
+  metricas medidas:
+    |D| = 256
+    dmin = 6
+    segundos = 0.3
+    esquemas_testados = 6
+  => NAO FECHADO: falhou em |D| > 256, A(16,5) >= 260
+resultados: /home/fabio/evolve-lab/results/switching_palavra.json
+EXIT=2

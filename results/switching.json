@@ -1,0 +1,28 @@
+{
+ "melhor": 256,
+ "dmin": 6,
+ "bipartido": true,
+ "n17": 256,
+ "dmin17": 6,
+ "historico": [
+  {
+   "coords": 1,
+   "fracao": 0.25,
+   "n": 256,
+   "dmin": 5
+  },
+  {
+   "coords": 1,
+   "fracao": 0.5,
+   "n": 256,
+   "dmin": 5
+  },
+  {
+   "coords": 1,
+   "fracao": 0.75,
+   "n": 256,
+   "dmin": 5
+  }
+ ],
+ "ok": false
+}

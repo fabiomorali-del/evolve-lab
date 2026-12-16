@@ -1,0 +1,10 @@
+============================================================================
+EXP38 -- construcao de Grauman (Lemma 2.2) por SAT, generalizada
+============================================================================
+N = Preparata: |N|=256 dmin=6
+pesos em N: [0, 6, 8, 10, 16]
+todos pares: True
+
+k=4: buracos=4 dmin(D)=6 dist(D,N)min=4
+  |E4(D)| = 72 (palavras que distam 4 de algum buraco)
+EXIT=143

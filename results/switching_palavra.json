@@ -1,0 +1,43 @@
+{
+ "melhor": 256,
+ "dmin": 6,
+ "esquemas": [
+  {
+   "esquema": "A_peso",
+   "n": 256,
+   "dmin": 4,
+   "buracos": 0
+  },
+  {
+   "esquema": "B_hash",
+   "n": 256,
+   "dmin": 4,
+   "buracos": 11
+  },
+  {
+   "esquema": "C_pop",
+   "n": 256,
+   "dmin": 4,
+   "buracos": 1
+  },
+  {
+   "esquema": "D_peso2",
+   "n": 256,
+   "dmin": 2,
+   "buracos": 220
+  },
+  {
+   "esquema": "E_rand1",
+   "n": 256,
+   "dmin": 4,
+   "buracos": 4
+  },
+  {
+   "esquema": "F_peso_shift",
+   "n": 256,
+   "dmin": 4,
+   "buracos": 0
+  }
+ ],
+ "ok": false
+}

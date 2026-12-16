@@ -1,0 +1,48 @@
+{
+ "melhor": 0,
+ "por_k": [
+  {
+   "k": 4,
+   "|D|": 4,
+   "|E|": 72,
+   "f": "nao convergiu"
+  },
+  {
+   "k": 5,
+   "|D|": 5,
+   "|E|": 86,
+   "f": "nao convergiu"
+  },
+  {
+   "k": 6,
+   "|D|": 6,
+   "|E|": 104,
+   "f": "nao convergiu"
+  },
+  {
+   "k": 7,
+   "|D|": 7,
+   "|E|": 116,
+   "f": "nao convergiu"
+  },
+  {
+   "k": 8,
+   "|D|": 8,
+   "|E|": 131,
+   "f": "nao convergiu"
+  },
+  {
+   "k": 9,
+   "|D|": 9,
+   "|E|": 144,
+   "f": "nao convergiu"
+  },
+  {
+   "k": 10,
+   "|D|": 10,
+   "|E|": 152,
+   "f": "nao convergiu"
+  }
+ ],
+ "ok": false
+}

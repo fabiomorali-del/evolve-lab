@@ -150,6 +150,35 @@ Ver [`docs/05`](docs/05-a2-17-6-tres-bugs.md).
 O certificado precisa de um objeto mais forte que cliques: SDP/Lovász com
 dual racional factível, ou Sherali–Adams nível k. **A máquina não muda; o
 objeto muda.**
+## Reprodução do (16, 260, 5) de Grauman
+
+Reconstruí o código de 260 palavras a partir da Seção 8 e da Tabela 3 do
+paper (Zenodo 24542887), e o enumerador de pesos bate peso a peso:
+
+```
+|N| = 256  dmin 6   enums {4:20, 6:48, 8:120, 10:48, 12:20}      == paper
+|E| = 72   |O| = 72   |C| = 260   dmin 5
+enums de C: {5:20, 6:48, 7:16, 8:90, 9:16, 10:48, 11:20, 16:1}  == paper
+```
+
+**Medido: 0 palavras a distância ≥ 5 de todas as 260** — o código é
+saturado. `A(16,5) ≥ 261` não sai por adição; só por troca.
+
+### O caminho que não funcionou (e por quê)
+
+| Exp | Método | Resultado |
+|---|---|---|
+| `exp36` | switching com máscara global | 256, zero buracos |
+| `exp37` | switching por palavra (`f(w)` heurístico) | dmin 4, tudo descartado |
+| `exp38` | SAT das condições (Lemma 2.2) | não terminou em 200 s |
+| `exp39` | guloso + reparo | não convergiu |
+| `exp40` | **Tabela 3 do paper** | **260, dmin 5, enumerador exato** |
+
+A escolha de `f` depende de geometria finita (retas de AG(2,4), involução,
+Tabela 3) — não de fórmula fechada. Ler o paper foi o ponto de virada.
+
+Ver [`docs/13`](docs/13-grauman-260-reproduzido.md).
+
 ## A2(17,6) não cede a busca — e nove bugs de verificação
 
 Nove famílias de busca distintas param em **256**:

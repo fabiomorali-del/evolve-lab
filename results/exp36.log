@@ -1,0 +1,32 @@
+============================================================================
+EXP36 -- switching de Preparata: alvo |D| >= 260 em F2^16
+============================================================================
+Preparata: |P|=256 dmin=6
+
+fase 1: switching 1..5 coordenadas x fracoes variadas
+  coords=1 frac=0.25: |D|=256 dmin=5  (0s)
+  coords=1 frac=0.5: |D|=256 dmin=5  (0s)
+  coords=1 frac=0.75: |D|=256 dmin=5  (0s)
+
+fase 2: refinamento no melhor (256)
+
+MELHOR D: 256 palavras, dmin=6
+G5 bipartido: True
+codigo 17 bits: 256 palavras, dmin=6 (|C0|=256, |C1|=0)
+
+  [OK ] D verificado dmin >= 5
+  [FALHA] |D| > 256 (superou o teto recursivo da minha busca anterior)
+  [FALHA] A(16,5) >= 260
+  [OK ] G5 bipartido
+  [FALHA] codigo (17, >=260, 6) verificado
+  metricas medidas:
+    |D| = 256
+    dmin = 6
+    bipartido = True
+    n17 = 256
+    dmin17 = 6
+    segundos = 0.2
+  => NAO FECHADO: falhou em |D| > 256 (superou o teto recursivo da minha busca anterior), A(16,5) >= 260, codigo (17, >=260, 6) verificado
+resultados: /home/fabio/evolve-lab/results/switching.json
+D salvo em: /home/fabio/evolve-lab/results/D_switching.json
+EXIT=2
