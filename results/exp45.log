@@ -1,0 +1,11 @@
+============================================================================
+EXP45 -- |D|=5: SAT com orcamento 900s
+============================================================================
+
+[com 0,J] |D|=5 |E4|=88 dominios vazios=1
+  vars=1408 clausulas=60968 pares-dist6=1664
+  -> dominio vazio: UNSAT trivial (condicao 2)
+
+[so peso 8] |D|=5 |E4|=81 dominios vazios=0
+  vars=1296 clausulas=54001 pares-dist6=1460
+EXIT=124

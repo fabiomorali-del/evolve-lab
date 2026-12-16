@@ -150,6 +150,46 @@ Ver [`docs/05`](docs/05-a2-17-6-tres-bugs.md).
 O certificado precisa de um objeto mais forte que cliques: SDP/Lovász com
 dual racional factível, ou Sherali–Adams nível k. **A máquina não muda; o
 objeto muda.**
+## O teto do modelo de Grauman é 260 — e a razão é exata
+
+`Ker_tr(N)` (kernel de tradução do NR geométrico) tem **32 elementos, dim 5**:
+`0`, `J`, e **30 de peso 8** — que são `RM(1,4)` menos as constantes, com
+`dmin 8`. Grauman usou **dois** deles. Havia 30.
+
+Medido: `|D| = 4` é o máximo.
+
+```
+|D| = 2  (0,J + 0 peso-8):  |E4| = 40   domínios vazios = 0
+|D| = 3  (0,J + 1 peso-8):  |E4| = 56   domínios vazios = 0
+|D| = 4  (0,J + 2 peso-8):  |E4| = 72   domínios vazios = 0   <-- o paper
+|D| = 5  (0,J + 3 peso-8):  |E4| = 88   domínios vazios = 1   <-- morre
+```
+
+Um terceiro buraco esvazia o domínio de alguma palavra pela condição (2) do
+Lemma 2.2: `f(u)` teria de estar na interseção de quatro conjuntos de 12
+coordenadas com interseção vazia. **UNSAT trivial.**
+
+Isso fecha o eixo "mais buracos no kernel" — que é uma das perguntas abertas
+da Seção 9 do paper.
+
+### O erro de método que quase custou o resultado
+
+`exp38`/`exp41`/`exp43` concluíam "sem solução" a partir de **timeout**.
+Timeout não é UNSAT. A separação veio ao rodar o solver com o `f` do paper
+como *assumptions*:
+
+```
+Cadical153: SAT em 0.04 s     Glucose4: SAT em 0.03 s
+```
+
+Isso provou CNF correto e solver correto — o problema era puramente busca.
+Sem esse teste eu teria reportado UNSAT para uma instância satisfatível.
+
+> Valide a ferramenta de busca no caso de solução conhecida antes de usá-la
+> para decidir o caso desconhecido.
+
+Ver [`docs/14`](docs/14-teto-do-modelo-de-grauman.md).
+
 ## Reprodução do (16, 260, 5) de Grauman
 
 Reconstruí o código de 260 palavras a partir da Seção 8 e da Tabela 3 do
