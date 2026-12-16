@@ -1,0 +1,35 @@
+============================================================================
+EXP28 -- a lei e sobre otimalidade, nao sobre 256
+============================================================================
+precomputando distancias (65536 x 256)...
+
+--- PARTE 1: C = Preparata, |C| = 256 = A2(16,6)  [OTIMO] ---
+  r= 1: |A|=255 |B|max= 1 total=256 delta=+0 (cands=1, comps=1)  OK
+  r= 1: |A|=255 |B|max= 1 total=256 delta=+0 (cands=1, comps=1)  OK
+  r= 2: |A|=254 |B|max= 2 total=256 delta=+0 (cands=2, comps=2)  OK
+  r= 3: |A|=253 |B|max= 3 total=256 delta=+0 (cands=3, comps=3)  OK
+  r= 3: |A|=253 |B|max= 3 total=256 delta=+0 (cands=3, comps=3)  OK
+  r= 8: |A|=248 |B|max= 8 total=256 delta=+0 (cands=8, comps=8)  OK
+
+--- PARTE 2: C' subconjunto PROPRIO de Preparata, |C'|=128 [NAO-OTIMO] ---
+    (dmin(C') >= 6 ainda, mas |C'| = 128 < A2(16,6) = 256)
+  r= 1: |A|=127 |B|max=129 total=256 delta_vs_|C'|=+128 (cands=145, comps=87)
+  r= 1: |A|=127 |B|max=129 total=256 delta_vs_|C'|=+128 (cands=145, comps=87)
+  r= 2: |A|=126 |B|max=130 total=256 delta_vs_|C'|=+128 (cands=162, comps=59)
+  r= 3: |A|=125 |B|max=131 total=256 delta_vs_|C'|=+128 (cands=179, comps=45)
+  r= 8: |A|=120 |B|max=136 total=256 delta_vs_|C'|=+128 (cands=264, comps=17)
+
+  [OK ] codigo OTIMO: |A|+|B| = 256 exato em todos os casos
+  [OK ] codigo NAO-OTIMO: existe A com |A|+|B| > |C'| (lei tem conteudo de otimalidade)
+  [OK ] codigo NAO-OTIMO: |A|+|B| <= 256 (teto de A2(16,6))
+  metricas medidas:
+    otimo_deltas = [0, 0, 0, 0, 0, 0]
+    subcodigo_deltas = [128, 128, 128, 128, 128]
+    subcodigo_max = 256
+  => FECHADO: todas as condicoes nomeadas passaram
+resultados: /home/fabio/evolve-lab/results/otimalidade.json
+
+CONFIRMADO: a lei do 256 e o caso |C|=A2(16,6) de um teorema
+geral sobre codigos OTIMOS. Em codigo nao-otimo a igualdade falha
+para cima -- exatamente como a prova de 4 linhas preve.
+EXIT=0

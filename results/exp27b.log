@@ -1,0 +1,40 @@
+============================================================================
+EXP27b -- absorcao: ILP esparso, guarda de memoria, escopo declarado
+============================================================================
+precomputando distancias...
+  r=  1: OK_TRIVIAL=12   (1s)
+  r=  2: OK_TRIVIAL=12   (1s)
+  r=  3: OK_TRIVIAL=12   (2s)
+  r=  4: OK_TRIVIAL=12   (2s)
+  r=  6: OK_TRIVIAL=12   (3s)
+  r=  8: OK_TRIVIAL=12   (3s)
+  r= 12: OK_TRIVIAL=12   (4s)
+  r= 16: OK_TRIVIAL=12   (5s)
+  r= 20: OK=2 OK_TRIVIAL=10   (5s)
+  r= 24: OK=5 OK_TRIVIAL=7   (6s)
+  r= 32: OK=5 OK_TRIVIAL=7   (6s)
+  r= 40: OK=12   (7s)
+  r= 48: OK=12   (7s)
+  r= 64: OK=12   (8s)
+  r= 80: OK=6   (8s)
+  r= 96: OK=6   (9s)
+  r=128: OK=6   (14s)
+  r=160: ILP_TIMEOUT=6   (739s)
+  r=192: NAO_TESTADO_TAMANHO=6   (751s)
+  r=224: NAO_TESTADO_TAMANHO=6   (770s)
+  r=255: NAO_TESTADO_TAMANHO=6   (871s)
+
+  [OK ] nenhuma falha real (L3/atribuicao/bloco)
+  [OK ] cobertura com exatamente r blocos em todos os testados
+  [OK ] casos efetivamente testados >= 150
+  metricas medidas:
+    casos_totais = 210
+    ok = 66
+    triviais = 120
+    nao_testados = 24
+    falhas = 0
+    r_com_cobertura_ok = [1, 2, 3, 4, 6, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 128]
+    max_extras_ok = 903
+  => FECHADO: todas as condicoes nomeadas passaram
+resultados: /home/fabio/evolve-lab/results/absorcao_muitos.json
+EXIT=0

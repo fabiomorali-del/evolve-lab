@@ -46,7 +46,8 @@ N = 16
 
 
 def build_dp(P):
-    DP = np.zeros((1 << N, 256), dtype=np.int8)
+    m = len(P)
+    DP = np.zeros((1 << N, m), dtype=np.int8)
     bloco = 2048
     for s in range(0, 1 << N, bloco):
         chunk = ALLW[s:s + bloco]

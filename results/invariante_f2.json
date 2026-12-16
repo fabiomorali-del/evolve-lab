@@ -1,0 +1,165 @@
+{
+ "linhas": [
+  {
+   "k": 16,
+   "tent": 0,
+   "|A|": 19,
+   "de_fora": 3,
+   "|B|max": 63,
+   "total": 82,
+   "f": 174,
+   "cands": 12789,
+   "comps": 1
+  },
+  {
+   "k": 16,
+   "tent": 1,
+   "|A|": 19,
+   "de_fora": 3,
+   "|B|max": 58,
+   "total": 77,
+   "f": 179,
+   "cands": 10357,
+   "comps": 1
+  },
+  {
+   "k": 16,
+   "tent": 2,
+   "|A|": 19,
+   "de_fora": 3,
+   "|B|max": 60,
+   "total": 79,
+   "f": 177,
+   "cands": 10900,
+   "comps": 1
+  },
+  {
+   "k": 32,
+   "tent": 0,
+   "|A|": 35,
+   "de_fora": 3,
+   "|B|max": 59,
+   "total": 94,
+   "f": 162,
+   "cands": 3501,
+   "comps": 1
+  },
+  {
+   "k": 32,
+   "tent": 1,
+   "|A|": 35,
+   "de_fora": 3,
+   "|B|max": 48,
+   "total": 83,
+   "f": 173,
+   "cands": 3235,
+   "comps": 1
+  },
+  {
+   "k": 32,
+   "tent": 2,
+   "|A|": 35,
+   "de_fora": 3,
+   "|B|max": 55,
+   "total": 90,
+   "f": 166,
+   "cands": 3208,
+   "comps": 1
+  },
+  {
+   "k": 64,
+   "tent": 0,
+   "|A|": 67,
+   "de_fora": 3,
+   "|B|max": 55,
+   "total": 122,
+   "f": 134,
+   "cands": 417,
+   "comps": 2
+  },
+  {
+   "k": 64,
+   "tent": 1,
+   "|A|": 67,
+   "de_fora": 3,
+   "|B|max": 51,
+   "total": 118,
+   "f": 138,
+   "cands": 547,
+   "comps": 1
+  },
+  {
+   "k": 64,
+   "tent": 2,
+   "|A|": 67,
+   "de_fora": 3,
+   "|B|max": 102,
+   "total": 169,
+   "f": 87,
+   "cands": 353,
+   "comps": 1
+  },
+  {
+   "k": 96,
+   "tent": 0,
+   "|A|": 99,
+   "de_fora": 3,
+   "|B|max": 106,
+   "total": 205,
+   "f": 51,
+   "cands": 124,
+   "comps": 89
+  },
+  {
+   "k": 96,
+   "tent": 1,
+   "|A|": 99,
+   "de_fora": 3,
+   "|B|max": 106,
+   "total": 205,
+   "f": 51,
+   "cands": 128,
+   "comps": 51
+  },
+  {
+   "k": 96,
+   "tent": 2,
+   "|A|": 99,
+   "de_fora": 3,
+   "|B|max": 121,
+   "total": 220,
+   "f": 36,
+   "cands": 129,
+   "comps": 55
+  },
+  {
+   "k": 128,
+   "tent": 0,
+   "|A|": 129,
+   "de_fora": 1,
+   "|B|max": 113,
+   "total": 242,
+   "f": 14,
+   "cands": 113,
+   "comps": 113
+  },
+  {
+   "k": 128,
+   "tent": 1,
+   "|A|": 129,
+   "de_fora": 1,
+   "|B|max": 113,
+   "total": 242,
+   "f": 14,
+   "cands": 113,
+   "comps": 113
+  },
+  {
+   "k": 128,
+   "|A|": 128,
+   "fora": 0,
+   "nota": "maximal"
+  }
+ ],
+ "ok": true
+}

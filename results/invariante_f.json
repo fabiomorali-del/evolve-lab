@@ -1,0 +1,14 @@
+{
+ "linhas": [
+  {
+   "n_fora": 0,
+   "|A|": 240,
+   "|B|max": 16,
+   "total": 256,
+   "f": 0,
+   "cands": 16,
+   "comps": 16
+  }
+ ],
+ "ok": false
+}

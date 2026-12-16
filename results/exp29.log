@@ -1,0 +1,22 @@
+============================================================================
+EXP29 -- f(A) = 256 - (|A| + |B|max): invariante de nao-extensibilidade
+============================================================================
+precomputando distancias...
+
+A inicial: 240 palavras de P, dmin=6
+candidatos fora de P (dist>=6 a A): 0
+  n_fora=0 tent=0: |A|=240 |B|max= 16 total=256 f(A)=+0  (cands=16 comps=16)
+
+  [OK ] f(A) >= 0 sempre (A uniao B e codigo)
+  [OK ] A dentro de P: f = 0
+  [FALHA] A contaminado: existe f > 0 medido
+  [OK ] f e monotonico em contaminacao (f nao decresce)
+  metricas medidas:
+    casos = 1
+    f_zero = 1
+    f_positivo = 0
+    f_max = 0
+    detalhe = [(0, 0)]
+  => NAO FECHADO: falhou em A contaminado: existe f > 0 medido
+resultados: /home/fabio/evolve-lab/results/invariante_f.json
+EXIT=2

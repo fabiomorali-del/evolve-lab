@@ -150,6 +150,47 @@ Ver [`docs/05`](docs/05-a2-17-6-tres-bugs.md).
 O certificado precisa de um objeto mais forte que cliques: SDP/Lovász com
 dual racional factível, ou Sherali–Adams nível k. **A máquina não muda; o
 objeto muda.**
+## A lei do 256 era otimalidade — e otimalidade gera um invariante novo
+
+Passei a sessão provando `|A| + |B| = 256` com cliques, ILP e absorção. Tudo
+funcionou e tudo era **desnecessário**. A prova tem quatro linhas:
+
+> Seja `C` ótimo (`|C| = A₂(n,d)`), `A ⊆ C`, e `B` com `dmin(B) ≥ d` e
+> `dist(B,A) ≥ d`. Então `A ∪ B` é código ⇒ `|A|+|B| ≤ A₂`. E `C \ A` é
+> admissível ⇒ `|B| ≥ |C|−|A|`. Logo **`|A|+|B| = A₂(n,d)` para todo `A ⊆ C`**.
+
+O conteúdo: *num código ótimo, nenhum buraco pode ser preenchido melhor do que
+pela própria parte removida.* Nada especial em 256.
+
+E o mecanismo em uma linha: se `w` é admissível para `A ⊆ P` e `w ∉ P`, então
+`P ∪ {w}` teria 257 palavras `> A₂(16,6)`. **Todo admissível já está em `P`.**
+Medido: com `A` de 240 palavras, candidatos fora de `P` = **0**.
+
+### O invariante que sobra
+
+    f(A) = A₂(n,d) − (|A| + |B|max)
+
+  - `f(A) ≥ 0` sempre (pois `A ∪ B` é código) — **provado**
+  - `f(A) = 0` ⇔ `A` cabe em algum código ótimo — **provado**
+  - `f(A) > 0` ⇒ `A` não está em nenhum ótimo — **certificado sem enumeração**
+
+Medido (`exp29b`, 14/14 casos com `f > 0`):
+
+```
+k= 16, +3 palavras fora de P: |A|=19  |B|max= 63  total= 82  f=+174
+k= 32, +3 palavras fora de P: |A|=35  |B|max= 59  total= 94  f=+162
+k= 64, +3 palavras fora de P: |A|=67  |B|max=102  total=169  f= +87
+k= 96, +3 palavras fora de P: |A|=99  |B|max=106  total=205  f= +51
+k=128, +1 palavra  fora de P: |A|=129 |B|max=113  total=242  f= +14
+```
+
+Uma palavra fora de `P` destrói 14 unidades de extensibilidade; três, até 179.
+
+E o teto **não** é o tamanho do código que contém `A`: para `C' ⊂ P` com
+`|C'|=128` (não-ótimo), o total é 256, não 128 — delta `+128` em todos os casos.
+
+Ver [`docs/11`](docs/11-a-lei-era-otimalidade.md).
+
 ## Prova verificável: certificado de cliques
 
 A lei do 256 passou de "medida" a **provada para r <= 16**, sem lema universal:
