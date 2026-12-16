@@ -294,13 +294,30 @@ Simplifica para: maximizar `|C₀|+|C₁|` com `dmin(C₀), dmin(C₁) ≥ 6` e
 
 Se `D` é **linear** com `dmin ≥ 5`, o grafo-5 é bipartido automaticamente
 (`f(x) = peso(x) mod 2`). Então todo `[16,k,≥5]` linear dá `(17, 2^k, 6)`.
-E Griesmer proíbe `[16,9,5]`: `5+3+2+2+1+1+1+1+1 = 17 > 16`. Logo o máximo
-linear é `2⁸ = 256`, **por teorema**.
+Griesmer **não** proíbe `[16,9,5]`: `5+3+2+1+1+1+1+1+1 = 16 = n`, exatamente no
+limite (correção de 2026-12-16; a soma `17` escrita antes tinha o termo
+`⌈5/4⌉ = 2` errado, quando `⌈5/8⌉ = 1` é o que entra em `i = 3`). O que Griesmer
+exclui é `[16,9,6]` e `[16,10,5]`. Portanto **o teto `2⁸ = 256` da família linear
+não está provado por Griesmer** — depende de `[16,9,5]` não existir, o que é
+questão separada (ver `docs/12`).
 
 Delsarte medido: `A₂(16,5) ≤ 426`, `A₂(17,6) ≤ 426`. O espaço entre 256 e 426
 é onde 260 viveria.
 
 ### Os nove bugs e as três classes
+
+### Estado da frente de cosets de RM(1,4) (medido 2026-12-16)
+
+| Exp | O que mediu | Resultado |
+|---|---|---|
+| exp59 | 512 translacoes de N | todas `dmin=6`; **nenhuma** admite `|D|=5` |
+| exp63 | `omega(Cay(F2^16/RM(1,4)))` exato (Tomita, 2135 nos, 1,2 s) | **`omega=8`** => `|C|<=32*8=256`, `dmin=5`; atinge 256 |
+| exp64 | `|K(x)|` para toda palavra fora de C | `|K|>=2` em 65276 => **1-por-2 impossivel** |
+| exp65 | k-por-(k+1) para k=2,3 | **impossivel** (30728 S, 0 com pool >=4) |
+| exp67 | hierarquia de subcodigos j=5..1 | 256, 256, 200, 256, 162; **nada supera 260** |
+
+Teorema: **se `omega = 8`, nenhuma uniao de cosets de `RM(1,4)` passa de 256**.
+A familia de cosets fecha em 256 e `A(16,5) >= 261` exige estrutura fora dela.
 
 | Classe | Assinatura | Defesa |
 |---|---|---|
