@@ -20,3 +20,24 @@ K = RM(1,4)  32 palavras  base 5
 --- j=2: 10 subespacos distintos, alvo omega=66 (|C|=264) ---
   sub0: |K'|=4 cosets=16384 |D|=13971 dens=0.847
   sub1: |K'|=4 cosets=16384 |D|=13971 dens=0.847
+  j=2: melhor omega=64 |C|=256 dmin_verificado=5  (185s)
+
+--- j=1: 5 subespacos distintos, alvo omega=131 (|C|=262) ---
+  sub0: |K'|=2 cosets=32768 |D|=30286 dens=0.923
+  sub1: |K'|=2 cosets=32768 |D|=30286 dens=0.923
+  j=1: melhor omega=81 |C|=162 dmin_verificado=5  (339s)
+
+total 591s
+MELHOR: |C| = 256 em j=None
+
+  [OK ] controle j=5 reproduz 256
+  [OK ] todos os niveis deram codigo com dmin>=5
+  [FALHA] algum nivel supera 260
+  metricas medidas:
+    por_nivel = [{'j': 5, 'omega': 8, '|C|': 256, 'dmin': 6}, {'j': 4, 'omega': 16, '|C|': 256, 'dmin': 5}, {'j': 3, 'omega': 25, '|C|': 200, 'dmin': 5}, {'j': 2, 'omega': 64, '|C|': 256, 'dmin': 5}, {'j': 1, 'omega': 81, '|C|': 162, 'dmin': 5}]
+    melhor = 256
+    melhor_j = None
+    segundos = 591.3
+  => NAO FECHADO: falhou em algum nivel supera 260
+resultados: /home/fabio/evolve-lab/results/hierarquia_v2.json
+EXIT=2

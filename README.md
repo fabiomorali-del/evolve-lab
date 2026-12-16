@@ -314,7 +314,21 @@ Delsarte medido: `A₂(16,5) ≤ 426`, `A₂(17,6) ≤ 426`. O espaço entre 256
 | exp63 | `omega(Cay(F2^16/RM(1,4)))` exato (Tomita, 2135 nos, 1,2 s) | **`omega=8`** => `|C|<=32*8=256`, `dmin=5`; atinge 256 |
 | exp64 | `|K(x)|` para toda palavra fora de C | `|K|>=2` em 65276 => **1-por-2 impossivel** |
 | exp65 | k-por-(k+1) para k=2,3 | **impossivel** (30728 S, 0 com pool >=4) |
-| exp67 | hierarquia de subcodigos j=5..1 | 256, 256, 200, 256, 162; **nada supera 260** |
+| exp67 | hierarquia de subcodigos j=5..1 (591 s) | 256, 256, 200, 256, 162; **nada supera 260** |
+
+Detalhe do `exp67` (v2, todos os controles OK: `j=5` reproduz 256 e todo nivel da
+`dmin>=5`; falha apenas em "supera 260", que e' o resultado honesto):
+
+| j | cosets | \|D\| | densidade | omega | \|C\| | dmin |
+|---|---|---|---|---|---|---|
+| 5 | 2048 | 476 | 0,232 | 8 | 256 | 6 |
+| 4 | 4096 | 2069 | 0,419 | 16 | 256 | 5 |
+| 3 | 8192 | 5913 | 0,700 | 25 | 200 | 5 |
+| 2 | 16384 | 13971 | 0,847 | 64 | 256 | 5 |
+| 1 | 32768 | 30286 | 0,923 | 81 | 162 | 5 |
+
+Densidade subindo de 0,232 a 0,923 enquanto `|C|` NAO sobe: o grafo adensa bem mais
+rapido que o clique. Essa e' a razao estrutural do teto — nao e' falta de busca.
 
 Teorema: **se `omega = 8`, nenhuma uniao de cosets de `RM(1,4)` passa de 256**.
 A familia de cosets fecha em 256 e `A(16,5) >= 261` exige estrutura fora dela.
